@@ -1,0 +1,15 @@
+{
+  "name": "fog-harbor-games",
+  "version": "1.0.0",
+  "private": true,
+  "description": "雾港游戏社 · 浏览器游戏及其制作、回归与交付流程",
+  "license": "UNLICENSED",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "check": "node scripts/check.mjs",
+    "sync": "node scripts/sync.mjs",
+    "test": "node scripts/test.mjs",
+    "test:all": "node scripts/test.mjs --all"
+  }
+}

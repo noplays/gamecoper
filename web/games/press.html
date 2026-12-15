@@ -1,0 +1,1195 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#111a1c">
+<title>黑潮印务 · 潮汐典藏版</title>
+<style>
+:root{color-scheme:dark;--ground:#10191b;--panel:#172426;--line:#35484a;--fg:#f4ecd8;--muted:#aebfbb;--gold:#edbd6f;--mint:#83d6bf;--coral:#ff8b71;--faint:rgba(230,225,195,.07);--serif:Georgia,'Noto Serif SC','Songti SC','SimSun',serif;--sans:'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif;--num:ui-monospace,'Cascadia Mono',monospace;--paper:#f3ebd4}
+*{box-sizing:border-box}
+body{margin:0;color:var(--fg);background:radial-gradient(ellipse at 64% 32%,#253e40 0%,#132123 56%,#0d1416 100%);min-height:100svh;font:16px/1.5 var(--sans);font-variant-numeric:tabular-nums}
+body:before{content:'';position:fixed;inset:0;pointer-events:none;opacity:.14;background:repeating-linear-gradient(113deg,transparent 0 3px,rgba(255,255,255,.035) 3px 4px);z-index:-1}
+button,input,select{font:inherit;color:inherit}button,select{cursor:pointer}button{border:1px solid #496062;background:#233639;border-radius:7px;min-height:40px;padding:7px 13px;font-weight:650;letter-spacing:.015em;touch-action:manipulation;transition:background .15s,border-color .15s,transform .15s,filter .15s}button:hover:not(:disabled){background:#304849;border-color:#8caeaa}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}button:active:not(:disabled){transform:scale(.977)}button:disabled{cursor:default;opacity:.42}button.on,button[aria-pressed=true]:not(.card){border-color:var(--gold);background:#413728;color:#f9d89d}.solid,.solid:hover:not(:disabled){background:var(--gold);color:#1a221d;border-color:#e5ae57}.solid:hover:not(:disabled){filter:brightness(1.09)}.danger{color:var(--coral)}.ghost{background:transparent}.small{min-height:34px;padding:5px 10px;font-size:14px}input,select{padding:8px 11px;background:#112022;border:1px solid #4e6768;border-radius:6px;min-height:42px;max-width:100%}a{color:var(--muted);text-decoration:none}a:hover{color:var(--gold)}h1,h2,h3,h4,p{margin:0}h1,h2,h3{font-family:var(--serif);letter-spacing:.055em}h2{font-size:23px}h3{font-size:19px}.muted,small{color:var(--muted)}small,.secondary{font-size:14px}.gold{color:var(--gold)}.mint{color:var(--mint)}.coral{color:var(--coral)}.mono{font-family:var(--num)}.row{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.split{justify-content:space-between}.stack{display:grid;gap:12px}.kicker{font:600 12px/1.4 var(--num);letter-spacing:.18em;color:var(--gold)}.plate{background:linear-gradient(140deg,#1c2e30,#142022);border:1px solid var(--line);border-radius:10px;box-shadow:inset 0 1px rgba(255,255,255,.025),0 10px 28px #0001}.app{width:min(1410px,100%);padding:0 clamp(14px,3vw,45px) 22px;margin:0 auto}
+
+.trace{display:flex;align-items:center;gap:5px;flex-wrap:wrap}.token{padding:4px 8px;border:1px solid #455659;border-radius:4px;background:#172629;font-size:13px;color:#c0d2cd}.token:last-child{color:var(--gold);border-color:#a5814c}.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:17px 0 0;font-size:13px;color:#98b0aa}.market,.ending{padding:20px;display:grid;gap:16px}.market>.row{align-items:start}.market .shop-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.stock{display:flex;gap:8px;padding:13px 14px;flex-direction:column;border:1px solid #4a5f60;border-radius:9px;background:linear-gradient(140deg,#23393b,#17282a)}.stock .mark{height:39px;width:39px}.stock p{font-size:14px;color:#cbdbd3;flex:1}.stock h3{color:var(--color);font-size:18px}.stock.bought{justify-content:center;align-items:center;min-height:112px;background:transparent;border-style:dashed}.shopsplit{display:grid;grid-template-columns:1fr 1fr;gap:12px}.service{padding:12px;border:1px solid #374b4f;border-radius:8px;display:grid;gap:7px}.service p{color:#bdd1c9;font-size:14px}.service select{width:100%}.service button{font-size:15px}.receipt{display:flex;align-items:center;gap:9px;justify-content:space-between;flex-wrap:wrap;padding:10px 12px;background:#1b3634;border:1px solid #47706b;border-radius:6px;font-size:14px}.income{background:#172124;padding:10px 12px;border:1px solid #3b5355;border-radius:6px;font-size:15px}.ending{background:linear-gradient(135deg,#183438,#1d2929);min-height:360px;align-content:center}.ending h2{font-size:clamp(26px,4vw,50px)}.ending .report{display:grid;gap:10px;grid-template-columns:repeat(3,1fr)}
+dialog{padding:0;border:1px solid #5d7471;border-radius:12px;background:linear-gradient(155deg,#203335,#121f22);color:var(--fg);width:min(690px,94vw);max-height:89svh;box-shadow:0 24px 100px #0009}dialog::backdrop{background:#030c10bf;backdrop-filter:blur(4px)}.window{display:grid;gap:17px;padding:19px 22px}.window>.heading{padding-bottom:12px;border-bottom:1px solid var(--line)}.window p,.window li{line-height:1.7;color:#cbd9d2}.window input{width:100%;letter-spacing:.04em}.window .trow{border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr auto auto;gap:12px;font-size:14px;align-items:center;padding:8px 0}.window .mark{width:48px;height:48px}.window .ledger li{padding:7px 0;display:flex;gap:12px;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.ledger,.records{padding:0;margin:0;list-style:none}.handbook{display:grid;gap:5px}.handbook .trow{grid-template-columns:90px 1fr 108px}.handbook b{color:var(--gold)}.modlist{display:grid;grid-template-columns:1fr 1fr;gap:6px}.modlist>div{display:flex;gap:10px;align-items:center;background:#122022;padding:10px;border-radius:5px}.modlist p{font-size:14px}.modlist strong{color:var(--color)}.modlist .mark{width:35px;height:35px}.deckgrid{display:grid;gap:5px;grid-template-columns:repeat(13,minmax(0,1fr))}.unit{font:700 14px/1.2 var(--num);padding:5px 0;border:1px solid #4e6666;border-radius:4px;text-align:center;position:relative;min-height:47px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#162628}.unit span{font-size:12px;color:var(--gold)}.unit.red{color:#ff9783}.unit.gone{opacity:.22}.unit.held{outline:2px solid var(--gold);outline-offset:-1px}.unit.cut{text-decoration:line-through;opacity:.22}.unit.picked{outline:2px solid var(--mint);background:#344e4d}.settings{display:flex;gap:12px;flex-wrap:wrap}.settings label{display:flex;align-items:center;gap:6px}.settings input{width:auto;min-height:0;accent-color:#edbd6f}.issue-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.issue-grid>div{border:1px solid #44595b;border-radius:7px;padding:8px;display:grid;gap:3px;font-size:14px}.issue-grid .here{border-color:var(--gold);background:#342f22}.toast{position:fixed;pointer-events:none;bottom:24px;left:50%;transform:translateX(-50%);max-width:92vw;width:max-content;background:#eee2c4;color:#122224;border-radius:8px;box-shadow:0 12px 36px #0004;padding:11px 18px;z-index:6;font-size:15px;font-weight:600}.toast:empty{display:none}.float{animation:raise .28s ease-out}.choice{border:1px solid #496564;border-radius:7px;padding:11px;text-align:left}.choice p{font-size:14px;font-weight:400;margin-top:4px}.hist{padding:10px;border:1px solid var(--line);border-radius:6px}.hist summary{cursor:pointer}.quick{color:var(--mint)}.newrun .choice{display:block;width:100%}.newrun{display:grid;gap:9px}.settingstext{font-size:14px}.inkline{font-size:14px;display:flex;gap:8px;flex-wrap:wrap}.sale-row{display:flex;gap:7px;align-items:center;flex-wrap:wrap}.sale-row>div{flex:1;min-width:130px}.sale-row button{padding:7px 11px}
+@keyframes raise{from{opacity:.1;transform:translateY(7px)}to{opacity:1;transform:none}}
+
+.bynd{display:flex;align-items:center;gap:8px;flex-wrap:wrap;min-width:0}
+.bynd .tickets{min-height:34px;font-size:14px;letter-spacing:0;color:var(--gold);padding:4px 9px;border-color:#a88451;background:linear-gradient(110deg,#352e23,#242922)}
+.slip{padding:12px 14px;background:linear-gradient(150deg,#3a3325,#1b2625);border:1px solid #b0834e;border-radius:6px;display:grid;gap:7px;align-content:start;position:relative}
+.slip:before{content:"";border-top:1px dashed #92774b;position:absolute;inset:5px 7px auto}
+.slip h3{color:#f2ca81;font-weight:700}
+.slip small{font-size:14px}
+.slip p,.window .slip p{font-size:15px;line-height:1.5}
+.slip-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.slip-pair button{cursor:pointer;color:inherit;text-align:left;font-weight:400;letter-spacing:0;align-content:stretch;grid-template-rows:auto 1fr auto;touch-action:manipulation}
+.slip-pair button:hover:not(:disabled){border-color:var(--gold);background:linear-gradient(150deg,#4e3c27,#2a3931)}
+.slip-pair button strong{font-family:var(--serif);color:var(--gold);font-size:20px}
+.slip-pair button span{font-size:15px}
+.slip-pair button b{color:var(--mint);font-size:14px}
+.slip-link{color:#ffcf8b;border:1px dashed #bc945b;background:#2a2920;font-size:14px;min-height:40px;padding:7px 10px}
+.nextline{margin-left:auto;justify-content:flex-end}
+.stage.farmed{color:#f2c983;border-color:#ac8651;border-style:dashed}
+@media(max-width:650px){.slip-pair{grid-template-columns:1fr;gap:9px}.bynd{gap:3px}.bynd .tickets,.bynd .small{padding:5px 7px;font-size:13px}.rolls-head:has(.tickets) .dir{display:none}.market>.row .nextline{margin-left:0;width:100%;display:grid;gap:8px}.nextline .solid{grid-row:1}.nextline .slip-link{grid-row:2}.market .receipt{gap:4px}.slip-pair button{gap:4px}.stage.farmed{white-space:nowrap}}
+
+
+:root{--bg:none;--plates:none;--platesB:none;--faces:none;}
+:root{
+ --sea:#063445;--deep:#081d26;--edge:#dca96284;--soft:#f2c4823c;--gold:#ffd278;--mint:#81edda;--coral:#ffa488;--fg:#ffefd2;--muted:#b1c7c6;
+ --serif:'Noto Serif CJK SC','Source Han Serif SC','Songti SC','STSong','SimSun',Georgia,serif;
+ --sans:'Microsoft YaHei UI','Microsoft YaHei','PingFang SC','Noto Sans CJK SC','Noto Sans SC',sans-serif;
+ --num:'Georgia',Cambria,'Times New Roman',serif;
+ --rail:clamp(235px,21.7vw,350px);--cw:clamp(74px,min(10.2vw,16.4svh),184px);
+ --cut:clamp(57px,min(7.55vw,11.8svh),128px);--gap:clamp(9px,1.8svh,22px);
+}
+body{font-size:clamp(14px,1.1vw,18px);background:#061c25;overscroll-behavior:contain;overflow-x:hidden}
+body:before{display:none}
+button{background:linear-gradient(170deg,#234852,#102d37);border-color:#46747b;color:#fdf0d5;border-radius:7px;box-shadow:inset 0 1px #f4faff23,0 3px #04161d,0 4px 7px #03131944;line-height:1.42}
+button:hover:not(:disabled){filter:brightness(1.15);background-color:#2c525e;border-color:#ffe3a9}
+button:focus-visible{z-index:14;position:relative}button:disabled{opacity:.58}
+button.solid{color:#391908;border-color:#ffe699;background:linear-gradient(174deg,#ffe099,#ffb54c 80%);box-shadow:inset 0 1px #fff5cc,0 4px #ac542b,0 6px 9px #0006}
+button.solid:hover:not(:disabled){background:linear-gradient(#ffe398,#ffb548)}button:active:not(:disabled){translate:0 2px;transform:none}
+button:focus-visible{outline:3px solid var(--gold)}
+button.railbtn,.railbtn:hover:not(:disabled),button.menu,button.order,button.wells,.wells:hover:not(:disabled){min-height:32px;padding:3px 6px;box-shadow:none;border:0;background:none;color:var(--gold)}
+.sea{position:fixed;z-index:-1;pointer-events:none;inset:0 0 0 var(--rail);background:#124150;isolation:isolate;overflow:hidden}
+.sea>svg{position:absolute;inset:0;width:100%;height:100%}
+.sea:after{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 53% 44%,#0d191400 35%,#06202b51 71%,#031923a8 110%),linear-gradient(0deg,#021421ac,transparent 39%),repeating-linear-gradient(78deg,#ecc37904 0 1px,transparent 1px 4px)}
+.sea .light,.sea .glints{position:absolute;inset:0;pointer-events:none}
+.light{background:radial-gradient(ellipse at 58% 38%,#ffa3534c,transparent 28%);mix-blend-mode:screen;animation:breathe 7s ease-in-out infinite alternate}
+.glints{background:radial-gradient(ellipse 1.4px 1.4px at 10% 16%,#fff9c4 0%,#ffe6af66 75%,transparent),radial-gradient(ellipse 1.6px 1.6px at 74% 84%,#ffe5a1,transparent),radial-gradient(ellipse 1px 1px at 37% 68%,#ffecba,transparent);background-size:117px 163px,183px 151px,101px 109px;animation:floatLight 10s linear infinite}
+@keyframes breathe{from{opacity:.04}to{opacity:.64}}
+@keyframes floatLight{0%,100%{opacity:0}45%{opacity:.88}from{transform:translate(-20px,60px)}to{transform:translate(24px,-35px)}}
+.app{width:100%;max-width:none;min-height:100svh;padding:0;overflow:clip}
+.workspace{display:grid;grid-template-columns:var(--rail) minmax(0,1fr);min-height:100svh}
+.side{display:flex;flex-direction:column;align-self:start;min-height:100svh;width:100%;gap:var(--gap);justify-content:center;padding:clamp(18px,3.6svh,54px) clamp(15px,1.55vw,34px);
+ background:repeating-linear-gradient(125deg,#b7e3be05 0 1px,transparent 1px 4px),linear-gradient(150deg,#153841 0,#092631 37%,#071e28 88%,#12373c);
+ border-right:1px solid #bc9156;box-shadow:inset -5px 0 0 #061923,inset -6px 0 #c19a5e77,7px 0 18px #04152351;
+ position:relative}
+.side:before,.side:after{content:"";height:4px;position:absolute;inset:8px 12px auto 9px;border-block:1px solid var(--edge)}
+.side:after{inset:auto 12px 8px 9px}
+.top,.brand,.order,.phase,.tally,.formula-title,.formula,.resources,.result,.imprint,.cash,.rolls,.rolls-head,.roller,.buttons,.shelf,.hand,.hintbar,.wells,.inkwell,.stat,.traceband{display:flex;align-items:center}
+.top,.order,.phase,.tally,.formula-title,.result,.imprint,.rolls,.rolls-head,.stat,.traceband{justify-content:space-between}
+.brand{gap:9px}.brand h1{font-size:clamp(21px,1.85vw,30px);letter-spacing:.09em;line-height:1.4;font-weight:850;white-space:nowrap}.brandmark{width:clamp(35px,3.65vw,60px);height:auto;filter:drop-shadow(1px 3px 3px #0005)}.brand .kicker{font:600 clamp(8px,.68vw,12px)/1.5 Georgia;letter-spacing:.16em;text-transform:uppercase;color:#f4bd72}.cash{gap:5px;font:700 clamp(19px,1.7vw,30px) var(--num);color:var(--gold)}
+.coin{position:relative;display:inline-block;border-radius:50%;width:.88em;aspect-ratio:1;background:linear-gradient(155deg,#fff1b9,#d18221);box-shadow:inset 0 0 0 1px #ffd576,inset 0 0 0 3px #98601b,0 3px #6c341a}.coin:after{content:'';position:absolute;inset:32%;background:#5e381e;box-shadow:0 1px 1px #ffe687}
+button.menu{display:none}
+.booklet{margin-top:.3em;border-top:1px solid var(--edge);padding:.3em 0 .15em}
+button.order{width:100%;padding:0 1px;min-height:38px;font-weight:500;font-size:.9em;margin-bottom:4px;color:var(--gold)}
+.order .issue{display:flex;align-items:center;gap:.8em;line-height:1.35}
+.order b{color:var(--fg);font-family:var(--serif);font-size:1.43em;letter-spacing:.13em}
+.phase{gap:6px}
+.stage{min-width:0;flex:1 1 0;position:relative;text-align:center;background:#061a23ae;color:#c0d4d1;padding:.49em 1px .57em;line-height:1.32;border-radius:4px;border:1px solid #5d898970;box-shadow:inset 0 0 8px #02101652}
+.stage span{display:block;font-size:clamp(12px,1.05vw,16px);letter-spacing:.08em}
+.stage b{display:block;font:700 clamp(16px,1.55vw,24px)/1.12 var(--num);margin-top:4px;letter-spacing:.015em}
+.stage.current{border-color:#ffd684;background:linear-gradient(160deg,#fff1c3,#efbd6e);color:#402015;box-shadow:inset 0 0 0 2px #d19344,0 3px #823913,0 5px 8px #0003}
+.stage.current:after{content:'';position:absolute;top:100%;left:50%;transform:translateX(-50%);border:6px solid transparent;border-top-color:#e4ac53}
+.stage.done:not(.current){color:#85b6ab}
+.ledger-score{padding-top:4px}.tally{font-size:.94em;white-space:nowrap;color:var(--muted);gap:4px;flex-wrap:wrap}
+.tally strong{font:700 clamp(22px,2.25vw,37px)/1.1 var(--num);letter-spacing:-.02em;color:#fff3cf}
+.target{font:500 1.33em var(--num);color:#f3ca8f}
+.progress{position:relative;height:7px;margin-top:.6em;background:#010e16;border-radius:4px;box-shadow:0 1px #477076;overflow:hidden}
+.progress i{display:block;background:linear-gradient(90deg,#249b99,#fdd27a);width:var(--p);height:100%;position:absolute;left:0;top:0;border-radius:inherit}
+.forecast{padding:.7em .8em .55em;background:#011721ab;border:1px solid #295059;border-radius:8px;display:grid;gap:.6em;box-shadow:inset 0 2px 8px #0003}
+.formula-title small,.result small{font-size:.92em}
+.formula-title b{font:700 1.27em var(--serif);letter-spacing:.035em}
+.formula-title b small{color:var(--gold);font:600 .75em var(--num)}
+.formula{gap:9px}
+.number{flex:1 1 0;text-align:center;display:grid;gap:1px;border-radius:5px;font:700 clamp(22px,2.15vw,36px)/1.08 var(--num);padding:5px 1px 7px;color:#fff!important;text-shadow:0 2px 1px #0b26354f;min-width:0;overflow-wrap:anywhere}
+.number small{color:#fff4e8;font:500 clamp(12px,.95vw,16px)/1.25 var(--sans);letter-spacing:.12em}
+.number.blue{background:linear-gradient(170deg,#218eb5,#165994);box-shadow:inset 0 1px #64d1ef,0 3px #0e3e60}
+.number.red{background:linear-gradient(170deg,#e65b41,#b82c29);box-shadow:inset 0 1px #fd9b66,0 3px #681620}
+.result b,.stat b{font:700 1.7em/1.2 var(--num);color:var(--gold)}
+.resources{gap:8px}.resources>div{display:flex;flex:1;align-items:center;justify-content:space-around;min-height:40px;border-top:1px solid #79a8ab55;border-bottom:1px solid #79a8ab55;font-size:clamp(12px,1vw,16px)}
+.resources b{font:700 1.95em var(--num);color:#75d2f3}.resources>div+div b{color:var(--coral)}
+.boss{background:linear-gradient(90deg,#70261ccc,#4f1f1a77);border-left:3px solid #f87a52;padding:.58em .75em;font-size:clamp(13px,1vw,16px);line-height:1.55}
+.boss strong{display:block;color:#ffb584;letter-spacing:.05em;margin-bottom:.18em}
+.boss.future{background:linear-gradient(90deg,#c09b4f22,#593c181a);border-color:#d2a858}
+.boss.future strong{color:var(--gold)}
+.nav{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.nav button{padding:4px;font-size:clamp(13px,1.02vw,16px);min-height:37px}
+.nav button:nth-child(4){grid-column:1/-1}
+.imprint{font-size:12px;color:#9eb9bc;gap:8px}
+.imprint small{max-width:60%;font:italic 14px var(--num);overflow-wrap:anywhere;text-align:right}
+.main{display:flex;flex-direction:column;align-items:stretch;min-width:0;padding:clamp(12px,2.1svh,28px) clamp(17px,2.75vw,56px) clamp(8px,1.6svh,19px)}
+.rolls{align-items:flex-start;gap:16px}
+.desk .main,.mat{min-height:0}
+.tools{width:calc(var(--cut)*5.5);max-width:65%}
+.rolls-head{font-size:clamp(13px,1.02vw,16px);font-weight:600;text-shadow:0 1px 3px #001318;margin-bottom:6px;white-space:nowrap}
+.rolls-head b{font:700 1.15em var(--num);color:var(--gold)}
+.dir{margin-left:1.2em;color:var(--muted);font-size:.9em}
+.railbtn{font-size:.96em}.railbtn:hover:not(:disabled){color:#fff;background:rgba(8,23,34,.6)}
+.roller{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2.3%;align-items:stretch}
+.mod,.empty{min-width:0;padding:0;aspect-ratio:.758;display:grid;place-items:center;border:1px solid #d5b67865;background:linear-gradient(#041a25a6,#041e2b94);border-radius:7px;box-shadow:inset 0 3px 8px #020e1a75,0 1px #bcf3ed19;position:relative}
+.empty:before{position:absolute;content:'';inset:5px;border:1px solid #d2bc7726;border-radius:4px}
+.empty b{width:45%;aspect-ratio:1;display:grid;place-items:center;border:1px solid #dfc28535;border-radius:50%;font:600 1.2em var(--serif);color:#d2c19366}
+.mod{display:block;width:100%;padding:3px;background:linear-gradient(157deg,#fff4c9,#e6b55a 38%,#ad612d 48%,#ffe897 68%,#b1602b);border:0;box-shadow:0 3px #65381e,2px 6px 9px #020d1982}
+.mark{width:45px;height:auto;display:block;flex:none;border-radius:5px}
+.mod .mark{width:100%;height:100%;background:#131c25}
+.mod:after{content:'';position:absolute;inset:2px;pointer-events:none;background:linear-gradient(120deg,transparent 37%,#fff5c47c 50%,transparent 63%) 100% / 330% 100%;mix-blend-mode:screen;animation:foil 8s ease infinite}
+@keyframes foil{0%,50%{background-position:100%}75%,100%{background-position:0%}}
+.mod strong{position:absolute;left:9%;right:9%;bottom:7%;background:#092434;color:#ffe1a3;border-block:1px solid #dda157;font-size:clamp(12px,1.14vw,20px);font-family:var(--serif);letter-spacing:.1em;line-height:1.48;text-align:center}
+.tip{display:none;position:absolute;top:105%;left:0;min-width:175px;max-width:235px;background:#0a202a;color:#fff3d2;padding:9px 10px;border:1px solid #e9bd70;border-radius:6px;box-shadow:0 8px 22px #0005;font-size:14px;font-weight:500}
+.mod:hover,.mod:focus-visible,.mod.live{z-index:8;transform:translateY(-6px) rotate(-2deg);box-shadow:0 0 0 1px #ffe0a1,1px 6px 18px #ffc75a85}
+.mod:hover .tip,.mod:focus-visible .tip{display:block}
+.inkbar{width:clamp(208px,18vw,295px);min-width:205px}
+.wells,.inks{display:flex;justify-content:space-between;gap:6px}
+button.wells{min-width:100%;font-size:clamp(13px,1.04vw,16px);padding:0;margin-bottom:6px;color:#f7e7c3}
+.wells small{font:italic bold 1em Georgia;color:var(--gold)}
+.inkwell{gap:4px;letter-spacing:.12em}
+.inkwell i{display:block;width:9px;height:15px;border:1px solid currentColor;border-radius:8px 8px 3px 3px;opacity:.68}
+.inkwell i.full{background:currentColor;box-shadow:inset 1px 2px 1px #fffffe88,0 0 6px currentColor;opacity:1}
+.inks{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.skill{padding:4px 6px;min-height:clamp(31px,4.8svh,48px);font-size:clamp(13px,1.02vw,17px);color:#faefd6}
+.skill[aria-pressed=true]{background:#7b5228;border-color:#efc97e}
+.skill:disabled{background:#06242edb;opacity:1;color:#97aaab;border-color:#3c6167;box-shadow:inset 0 2px 5px #0004}
+.foot{display:flex;justify-content:space-between;gap:8px;font-size:clamp(11px,.9vw,14px);line-height:1.35;padding-top:clamp(11px,2.2svh,23px);color:#b0c4c1;text-shadow:0 1px 4px #06202d}
+.foot a{color:var(--gold)}
+
+.mat{display:grid;grid-template-rows:minmax(105px,1fr) auto auto auto;flex:1;position:relative;}
+.breath{position:relative;pointer-events:none}
+.hintbar{justify-self:center;justify-content:center;gap:14px;min-height:42px;border:1px solid #deb8769e;border-radius:8px;background:linear-gradient(110deg,#081e2bee,#0c2c34ea);box-shadow:0 4px 16px #00111c33,inset 0 0 0 3px #02121666;font-size:clamp(14px,1.18vw,20px);padding:4px 9px 4px 17px;line-height:1.5}
+.hintbar:before{content:"";display:inline-block;width:9px;height:9px;rotate:45deg;background:#efb361;outline:1px solid #d4913d;outline-offset:2px;flex:none}
+.hintbar button{flex:none;min-width:32px}.hintbar button[data-a=coach]{font-size:1.43em;line-height:1}
+.shelf{width:100%;justify-content:center;align-items:center;padding-block:calc(var(--cw)*.35) calc(var(--cw)*.42);gap:calc(var(--cw)*.52)}
+.hand{justify-content:center;flex:none;min-width:0;perspective:920px}
+.card,.mini{padding:0;display:block;min-height:0;flex:none;position:relative;width:var(--cw);aspect-ratio:100/142;isolation:isolate;border-radius:calc(var(--cw)*.067);border:1px solid #fff6d5;
+ background:radial-gradient(ellipse at 19% 6%,#fffcf3,#fff4dd 58%,#f5dbaf);box-shadow:0 2px 0 #d6b886,0 4px #846138,-4px 1px 8px #4629113b,0 9px 13px #0007;color:#10293a;
+ transform:translateY(var(--arc)) rotate(var(--angle));transition:transform .17s ease-out,box-shadow .18s,opacity .17s,filter .18s}
+.card+.card{margin-left:calc(var(--cw)*-.206)}
+.hand:has(.card:nth-child(9)) .card+.card{margin-left:calc(var(--cw)*-.31)}
+.card>svg,.mini>svg,.backs svg{width:100%;height:100%;display:block;pointer-events:none}
+.card.red,.mini.red{color:#c82b28}
+.card:hover:not(:disabled){background:linear-gradient(140deg,#fffef0,#fff1cc);transform:translateY(calc(var(--arc) - 6%)) rotate(var(--angle));z-index:5;filter:brightness(1.025);border-color:white}
+.keycap{position:absolute;top:107%;left:35%;font:600 13px/1.15 Georgia;color:#d0dcd5;letter-spacing:0;transform:rotate(calc(-1 * var(--angle)));text-shadow:0 2px 3px #031825}
+.card[aria-pressed=true],.card[aria-pressed=true]:hover:not(:disabled){transform:translateY(calc(var(--arc) - 18%)) rotate(var(--angle));border-color:#fff0a7;z-index:4;box-shadow:0 0 0 3px #ffca61,0 6px #9a5026,0 8px 20px #ffc14a74,-1px 11px 13px #0007}
+.card[aria-pressed=true]:not(.count){box-shadow:0 0 0 3px #9ab3b8,0 6px #335766,0 11px 13px #0007;filter:saturate(.46)}
+.card[aria-pressed=true] .keycap{color:#ffcc72;background:#082532;border-radius:100%;width:18px;aspect-ratio:1;display:grid;place-items:center}
+.card[aria-pressed=true].count:after{content:'✓';position:absolute;top:-.59em;left:40%;font:800 clamp(12px,1.08vw,18px)/1 var(--sans);width:1.5em;aspect-ratio:1;border-radius:50%;background:#ffcf72;color:#38210d;display:grid;place-items:center;box-shadow:0 2px 5px #04152355}
+@keyframes arrive{0%{opacity:.12;transform:translate(78%,14%) rotate(9deg) rotateY(82deg)}85%{transform:translateY(calc(var(--arc) - 2%)) rotate(var(--angle))}}
+@keyframes lifting{0%{transform:translateY(var(--arc)) rotate(var(--angle))}85%{transform:translateY(calc(var(--arc) - 20%)) rotate(var(--angle))}}
+.card.arrive{animation:arrive .42s cubic-bezier(.18,.8,.4,1) var(--stagger) backwards}
+.card.lifting{animation:lifting .16s ease-out}
+.card.spent{opacity:.2;transform:translateY(calc(var(--arc) - 18%)) rotate(var(--angle));filter:brightness(.65)}
+button.deck,.deck:hover:not(:disabled){display:flex;position:relative;align-items:center;justify-content:center;flex-direction:column;padding:0;border:0;background:none;box-shadow:none;min-height:0;flex:none;gap:17px;width:calc(var(--cw)*.8)}
+.backs{width:100%;display:block;aspect-ratio:100/142;border-radius:6%;box-shadow:0 1px #6b563a,0 3px #f5e4bd,0 4px #6b5538,0 6px #f9e8c9,0 7px #6b5538,0 9px #e9cd9e,0 11px #685336,0 13px #e5c692,1px 21px 18px #0007;transform:rotate(5deg)}
+.deck b{position:absolute;top:calc(100% + 23px);padding:2px 4px;font:500 clamp(13px,1.03vw,17px)/1.3 var(--sans);white-space:nowrap;text-shadow:0 1px 4px #000}
+.buttons{display:grid;width:min(87%,750px);gap:clamp(8px,.84vw,18px);justify-self:center;grid-template-columns:1.6fr 1fr 1fr 1.6fr}
+.buttons button{padding:7px 4px;min-height:clamp(43px,6.65svh,66px);font-size:clamp(15px,1.36vw,22px);letter-spacing:.055em}
+.buttons .discard{background:linear-gradient(170deg,#d65439,#a52921);border-color:#ee8266;box-shadow:inset 0 2px #fa8460,0 4px #671911,0 7px 12px #00141c75}
+.buttons .clean{font-size:clamp(13px,1.14vw,18px)}
+.buttons button:disabled{opacity:.72;filter:saturate(.62)}
+.sample{display:flex;position:absolute;inset:0;align-items:center;justify-content:center;gap:9px;z-index:9}
+.sample:before{content:"";position:absolute;inset:-4% 6%;background:radial-gradient(ellipse,#031421ae,transparent 68%);pointer-events:none}
+.mini{width:calc(var(--cw)*.66);transform:none;animation:goUp .24s cubic-bezier(.17,.78,.3,1) calc(var(--k)*23ms) backwards}
+@keyframes goUp{from{transform:translateY(150%) scale(1.36) rotate(-5deg);opacity:.1}}
+.mini.faint{opacity:.55}
+.mini.scoring{animation:bump .2s ease both;box-shadow:0 0 0 3px #ffda76,1px 3px 25px #ffe792}
+.mini.scoring:before{content:attr(data-t);position:absolute;left:50%;bottom:106%;transform:translateX(-50%);color:#ffe7a0;text-shadow:0 2px 5px #032233,0 1px 2px #031722;background:#041824cc;padding:.15em .5em;border-radius:15px;white-space:nowrap;font-size:clamp(13px,1.1vw,18px);font-weight:700}
+@keyframes bump{0%{transform:none}65%{transform:translateY(-9%) scale(1.09)}100%{transform:translateY(-4%)}}
+.counting .number{animation:scoreHit .17s ease-out}
+@keyframes scoreHit{60%{transform:scale(1.06)}}
+.market,.ending{margin:auto 0;background:linear-gradient(120deg,#11333cf7,#071d28fa),#0d282d;border:1px solid #dbab60;box-shadow:inset 0 0 0 4px #071823,0 16px 34px #00121e95;gap:12px;padding:clamp(14px,1.7vw,32px)}
+.change .market,.change .ending{animation:printIn .46s cubic-bezier(.17,.8,.3,1) both}
+@keyframes printIn{from{transform:translateY(32px);opacity:0}80%{transform:translateY(-3px)}}
+.shop .rolls,.loss .rolls,.win .rolls{margin-bottom:20px}
+.shop .tools,.loss .tools,.win .tools{width:clamp(300px,25vw,460px)}
+.shop .roller,.win .roller,.loss .roller{max-width:415px}
+.stock{background:linear-gradient(160deg,#1c4248,#0e2633);border-color:var(--edge)}
+.stock .mark{width:clamp(52px,4.9vw,75px);height:auto;filter:drop-shadow(0 4px 4px #0004)}
+.stock .row{flex-wrap:nowrap}
+.stock button,.service button{color:#ffe4a8;border-color:#ae8446;box-shadow:0 3px #02141a}
+.market h2,.ending h2{color:#ffde92}
+.market .receipt,.market .service{background:#0c1e26;border-color:#4774789e;color:#fff1ce}
+.market .service{padding:10px}
+.market .service h3{font-size:17px}
+.traceband{margin-top:8px;color:var(--muted);font-size:14px}
+dialog{border:1px solid #c19b5d;background:linear-gradient(155deg,#163a42,#0c2532);border-radius:9px;scrollbar-color:#cda85e #15323b}
+dialog::backdrop{background:#03151caa;backdrop-filter:blur(3px)}
+.window h2{color:#ffdc8c}.window .mark{width:53px;height:auto}.modlist .mark{width:43px}.modal .heading{position:sticky;top:0}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+
+:root{--cw:min(calc((93vw - var(--rail))/8.15),16.5svh,184px);--cut:min(7.65vw,11svh,124px)}
+@media(min-width:881px){
+ .nav{grid-template-columns:repeat(4,1fr);gap:4px}
+ .nav button{font-size:clamp(12px,.96vw,16px);padding:3px 1px}
+ .nav button:nth-child(4){grid-column:auto}
+ .nav button:nth-child(5){grid-column:1/-1}
+ .desk .side{min-height:max(620px,100svh)}
+ .side{position:sticky;top:0}
+ .desk .side{position:relative}
+ .shop .rolls,.loss .rolls,.win .rolls{justify-content:center}
+}
+@media(min-width:881px) and (max-height:790px){
+ :root{--gap:clamp(7px,1.4svh,12px)}
+ .side{padding-block:20px}.stage{padding:.37em 0}.booklet{margin-top:0}
+ .top .brandmark{width:40px}.top h1{font-size:23px}
+ .forecast{gap:.44em;padding:.5em .65em}.boss{line-height:1.44}.resources>div{min-height:34px}
+ .shop .rolls{margin-bottom:12px}.market{gap:9px;padding:16px}.stock{padding:10px}.market .receipt{padding:7px 9px}
+}
+@media(min-width:881px) and (max-height:685px){
+ .imprint{display:none}.ledger-score{padding-top:0}.forecast{gap:.3em}.order .issue{font-size:13px}button.order{min-height:31px}
+ .side{padding-block:17px}.boss{padding:4px 7px;font-size:13px}.brand h1{font-size:22px!important}.stage b{font-size:17px}
+ .stage{padding:3px}.stage b{margin-top:1px}.number{font-size:21px;padding:4px}.top .brandmark{width:34px}
+ .result b{font-size:22px}.desk .side{min-height:max(540px,100svh)}.shop .tools{width:275px}
+}
+@media(min-width:881px) and (max-width:1120px){
+ .dir{display:none}.main{padding-inline:18px}.inkbar{min-width:190px}.tools{max-width:61%}
+ .skill{font-size:13px}.status{display:none}.stage b{font-size:16px}
+ .order b{font-size:17px}.top .brandmark{width:35px}.top h1{font-size:21px}
+ .stock .row{gap:5px}.stock .mark{width:45px}.stock h3{font-size:17px}.stock small{font-size:12px}
+ .market{padding:13px;gap:10px}.market .receipt{font-size:13px}.stock{padding:8px}.service select{font-size:13px}
+ .hintbar{font-size:14px}.mod strong{font-size:12px}
+}
+@media(max-width:880px){
+ :root{--rail:0px;--cut:min(7vw,8.25svh);--cw:min(11.27vw,14svh)}
+ .sea{inset:0;top:165px;height:calc(100svh - 165px)}
+ .workspace{display:flex;flex-direction:column}
+ .side{min-height:0;display:grid;align-items:center;grid-template-columns:1.05fr 1fr 1.1fr;grid-template-areas:"name stage score" "numbers stage boss" "buttons left boss";gap:6px 15px;border:0;border-bottom:1px solid #cc9654;padding:10px 15px 12px;box-shadow:0 6px 18px #03111c5b}
+ .side .top{grid-area:name;gap:5px}.booklet{grid-area:stage;padding:0;border:0}.ledger-score{grid-area:score}
+ .side #calc{grid-area:numbers;min-width:0}
+ .resources{grid-area:left;gap:6px}.side .nav{grid-area:buttons}
+ .side .boss{grid-area:boss;min-height:60px;margin:0;font-size:13px}
+ .side:before,.side:after,.imprint,.pc,.nav .pauseMenu{display:none}
+ .brand .kicker{display:none}.brandmark{width:30px}.brand{gap:6px}.brand h1{font-size:18px;letter-spacing:.08em}
+ .cash{font-size:18px}
+ button.menu{display:block;white-space:nowrap;font-size:13px;min-height:33px}
+ .stage{padding:5px 1px}.stage b{font-size:17px}.order b{font-size:16px}button.order{min-height:27px}
+ .resources>div{min-height:33px;padding:0 3px;font-size:12px}.resources b{font-size:20px}
+ .boss{padding:5px 8px}.nav button{min-height:33px;font-size:13px;padding:3px 1px}
+ .forecast{padding:3px 5px;gap:3px;background:none;border:0;box-shadow:none}
+ .formula{gap:5px}.number{padding:3px;font-size:20px;display:flex;align-items:center;justify-content:center;gap:5px}
+ .formula-title b,.result b{font-size:16px}
+ .rolls{gap:10px}
+ .tools{width:calc(var(--cut)*5.5);max-width:60%}
+ .main{padding:8px 15px;flex:1}
+ .mod strong{font-size:12px}.empty b{font-size:14px}
+ .inkbar{width:205px}.inkbar .wells,.rolls-head{margin-bottom:3px;line-height:1.3}
+ .inks{gap:5px}.skill{font-size:13px;min-height:32px}.dir{display:none}
+ .hintbar{font-size:14px;gap:9px;min-height:38px;padding-block:2px}.buttons{width:92%}.buttons button{min-height:44px}
+ .keycap,.foot .pc{display:none}
+ .foot{font-size:11px;padding-top:11px}
+ .mod .tip{left:0;min-width:140px}
+ .market,.ending{gap:10px;padding:13px}.market .shop-grid{gap:7px}.stock{padding:8px}.stock .mark{width:39px}.stock h3{font-size:16px}.stock small{font-size:12px}
+ .shelf{padding-bottom:calc(var(--cw)*.37)}
+ .shop .rolls,.loss .rolls,.win .rolls{margin-bottom:10px;justify-content:center}
+ .shop .tools,.win .tools,.loss .tools{width:min(61%,300px)}
+ .side:has(.stat) .nav{grid-template-columns:repeat(4,1fr)}
+ .nav button:nth-child(5){grid-column:auto}
+ .mat{grid-template-rows:minmax(84px,1fr) auto auto auto}
+}
+@media(max-width:670px){
+ :root{--cw:min(17.3vw,10.6svh);--cut:min(10.75vw,6.9svh)}
+ .sea{top:198px;height:max(382px,calc(100svh - 198px))}.sea svg{width:128%;left:-21%}
+ .side{grid-template-columns:1.04fr 1fr;grid-template-areas:"name stage" "score stage" "numbers left" "numbers buttons" "boss boss";gap:5px 10px;padding:6px 12px 7px}
+ .side .top{gap:3px}.top h1{letter-spacing:.06em;font-size:17px}.brand{gap:4px}.brandmark{width:24px}
+ .top .cash{font-size:16px;gap:3px}.cash .coin{width:.85em}
+ button.menu{padding:2px 3px;min-height:31px}
+ .tally{font-size:12px;line-height:1.1;gap:3px}.tally strong{font-size:20px}.target{font-size:16px}.progress{margin-top:4px;height:5px}
+ .ledger-score{padding:2px}.stage{padding:3px 0}.stage b{font-size:15px;margin-top:1px}.stage span{font-size:12px}
+ .phase{gap:4px}.stage.current:after{display:none}.order .issue{gap:5px}.order b{font-size:15px}.order{margin:0!important}
+ .booklet{margin-top:0}.booklet .order{font-size:12px}
+ .resources>div{min-height:29px;font-size:12px;padding:1px;gap:3px}.resources b{font-size:18px}
+ .nav{gap:4px}.nav button{font-size:13px;min-height:33px}
+ .side #calc{min-width:0}.forecast{padding:0}.number{font-size:18px;padding:3px 1px;gap:3px}.number small{font-size:11px}
+ .formula-title b,.result b{font-size:15px}.formula-title small,.result small{font-size:12px}
+ .side .boss{min-height:0;font-size:12px;line-height:1.5;padding:3px 7px}.side .boss strong{display:inline;margin-right:.45em;letter-spacing:0}
+ .main{padding:5px 10px 7px}.rolls{gap:8px}.tools{width:min(58%,calc(var(--cut)*5.5));max-width:58%}
+ .rolls-head{font-size:12px;gap:2px;min-height:31px}.rolls-head .railbtn{font-size:12px;padding:1px 0}.roller{gap:2%}
+ .bynd .tickets{font-size:12px;padding:2px 3px;min-height:26px}
+ .empty,.mod{border-radius:4px;aspect-ratio:.715;min-height:0}.mod{padding:1px}.mod strong{font-size:11px;line-height:1.17;letter-spacing:0;bottom:7%;left:5%;right:5%}.mod .mark{border-radius:3px}.empty:before{inset:3px}
+ .mod:hover .tip,.mod:focus-visible .tip{display:none}.empty b{width:65%;font-size:12px}
+ .inkbar{width:40%;min-width:0}
+ button.wells{font-size:12px;margin-bottom:3px;gap:3px;letter-spacing:0}button.wells small{display:none}
+ .inkwell{gap:2px;letter-spacing:0}.inkwell i{width:6px;height:12px}
+ .inks{gap:4px}.skill{padding:2px 0;min-height:30px;font-size:12px;letter-spacing:0;white-space:nowrap}
+ .mat{grid-template-rows:minmax(85px,1fr) auto auto auto}
+ .hintbar{font-size:13px;min-height:36px;gap:7px;line-height:1.4;padding:3px 4px 3px 9px;text-align:left}
+ .hintbar:before{display:none}.hintbar .railbtn{min-width:28px;min-height:30px;padding-inline:3px}
+ .shelf{padding:calc(var(--cw)*.26) 0 calc(var(--cw)*.28);gap:0;position:relative}
+ .hand{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:calc(var(--cw)*.286) calc(var(--cw)*.22);width:calc(var(--cw)*4.66)}
+ .hand:has(.card:nth-child(9)){grid-template-columns:repeat(5,minmax(0,1fr));gap:calc(var(--cw)*.3) 0;width:calc(var(--cw)*4.63)}
+ .card+.card,.hand:has(.card:nth-child(9)) .card+.card{margin-left:0}
+ .hand .card{--arc:0%!important;--angle:0deg!important;border-radius:6%;width:var(--cw)}
+ .hand:has(.card:nth-child(9)) .card{width:calc(var(--cw)*.88)}
+ .card[aria-pressed=true],.card[aria-pressed=true]:hover:not(:disabled){transform:translateY(-10%);box-shadow:0 0 0 2px #ffd766,0 4px #934d2c,0 5px 12px #ffa0548c}
+ .card:hover:not(:disabled){transform:none}
+ .card[aria-pressed=true].count:after{top:-6%;left:42%;width:1.35em;font-size:11px}
+ .keycap,.card[aria-pressed=true] .keycap{display:none}
+ .buttons{width:100%;gap:6px;grid-template-columns:1.25fr .82fr 1fr 1.25fr}
+ .buttons button,.buttons .clean{font-size:14px;padding:5px 0;min-height:44px;letter-spacing:0}
+ button.deck,.deck:hover:not(:disabled){position:absolute;right:4px;bottom:calc(100% + 53px);width:32px;gap:5px}
+ .backs{box-shadow:0 1px #8a6140,0 3px #ffe4ba,0 4px #ad7447,0 5px #ffdda1,0 8px 8px #0006}.deck b{font-size:11px;top:calc(100% + 4px);padding:3px;background:#0b2430de;border-radius:3px}
+ .mini{width:min(15vw,8.2svh)}.sample{gap:4px}.mini.scoring:before{font-size:11px}
+ .foot{padding-top:10px;justify-content:center;font-size:11px}
+ .stat{font-size:12px}.stat b{font-size:16px}
+ .nav button:nth-child(5){grid-column:1/-1}.side:has(.stat) .nav{grid-template-columns:repeat(3,1fr)}
+ .shop .tools,.win .tools,.loss .tools{max-width:100%;width:min(83%,290px)}
+ .shop .rolls,.win .rolls,.loss .rolls{margin-bottom:9px}
+ .market,.ending{padding:12px;gap:10px}.market h2{font-size:20px}.market .receipt{padding:7px 8px;font-size:13px}.market>.row{gap:6px}.market h3{font-size:16px}.market h3 small{font-size:12px}
+ .market .shop-grid,.shopsplit{grid-template-columns:1fr;gap:8px}
+ .stock{display:grid;align-items:center;grid-template-columns:1fr 92px;grid-template-areas:"prod buy" "detail buy";gap:4px 7px;position:relative;padding:9px 8px 9px 73px;min-height:86px}
+ .stock .row{grid-area:prod}.stock .row div{display:flex;gap:9px;align-items:center;flex-wrap:wrap}
+ .stock p{grid-area:detail;font-size:13px}.stock button{grid-area:buy;max-width:100%;padding:6px 4px;font-size:14px}
+ .stock .mark{position:absolute;left:9px;top:50%;transform:translateY(-50%);width:54px}
+ .stock.bought{display:flex;min-height:55px;justify-content:center;padding-left:0}
+ .window{padding:13px;gap:11px}.window .heading h2{font-size:20px}
+ .modlist{grid-template-columns:1fr}.deckgrid{grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}.deckgrid .unit:nth-child(13n+1){grid-column-start:1}
+ .unit{font-size:12px;min-height:40px;box-shadow:none}.issue-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .handbook .trow{grid-template-columns:64px 1fr 85px;gap:6px;font-size:13px}
+ .ledger li{font-size:13px}.ending .report{grid-template-columns:1fr 1fr}
+}
+@media(max-width:370px){
+ .side{padding:5px 7px;gap:4px 7px}.top .brandmark{display:none}.top h1{font-size:16px}
+ .order .issue{gap:3px}.stage b{font-size:13px}.stage span{font-size:11px}.number{font-size:17px}
+ .number small{display:none}.roller{gap:1.3%}.skill{font-size:11px}.inkwell i{width:5px;height:10px}.mod strong{font-size:10px}
+ .main{padding-inline:7px}.mod,.empty{aspect-ratio:.63}.hintbar{font-size:12px}.bynd{gap:2px}.bynd .tickets{font-size:11px}.bynd .railbtn{font-size:11px}
+ .resources>div{font-size:11px}.resources b{font-size:17px}.stock{grid-template-columns:1fr 77px;padding-left:64px}.stock .mark{width:46px}
+ .buttons button,.buttons .clean{font-size:13px}
+}
+@media(max-width:670px) and (max-height:725px){
+ :root{--cw:min(17.3vw,9.6svh)}
+ .mat{grid-template-rows:minmax(70px,1fr) auto auto auto}
+ .side .boss{font-size:11px}.nav button{min-height:29px}.inkbar .skill{min-height:27px}
+ .hintbar{min-height:32px;font-size:12px;padding-block:1px}.foot{font-size:10px}
+ .shelf{padding-block:calc(var(--cw)*.24)}
+ button.deck,.deck:hover:not(:disabled){width:29px;right:5px;bottom:calc(100% + 48px)}
+}
+
+.brief{padding:7px 11px;background:#422521ab;border-left:2px solid #c47952;font-size:clamp(13px,1vw,16px)}.brief b{color:#ffaf84}.brief strong{color:var(--gold)}.coinlabel{color:#ebc481;font-size:11px;font-family:var(--sans);font-weight:500;align-self:center}
+@media(max-width:1115px){.coinlabel{display:none}}
+@media(max-height:770px) and (min-width:881px){.shop .roller{max-width:290px}.shop .tools{max-width:290px}.shop .market .service{padding:8px}.shop .market .service select{min-height:36px;padding:4px 8px}.shop .market .service button{min-height:36px}.market .stock button{min-height:36px}.market .stock .mark{width:53px}}
+
+
+/* Preserve the readable index under every card in the fan, even at a selected edge. */
+.hand .card:hover:not(:disabled),.hand .card[aria-pressed=true],.hand .card[aria-pressed=true]:hover:not(:disabled){z-index:auto}
+.hand .card.spent{opacity:.035;pointer-events:none}
+.mat:has(.sample) .buttons{opacity:.5;pointer-events:none}
+.sea #atmos stop:nth-child(1){stop-color:var(--sky0,#051c2b)}
+.sea #atmos stop:nth-child(2){stop-color:var(--sky1,#0c3c46)}
+.sea #atmos stop:nth-child(3){stop-color:var(--sky2,#357470)}
+.sea #atmos stop:nth-child(4){stop-color:var(--sky3,#eca861)}
+.sea #ocean stop:nth-child(1){stop-color:var(--water0,#41857c)}
+.sea #ocean stop:nth-child(2){stop-color:var(--water1,#0b494e)}
+.sea #sun stop:nth-child(1){stop-color:var(--lunar0,#fff4ae)}
+.sea #sun stop:nth-child(2){stop-color:var(--lunar1,#ffb753)}
+.sea #silkSail stop:nth-child(3){stop-color:var(--sail0,#d23920)}
+.sea #silkSail stop:nth-child(4){stop-color:var(--sail1,#9b2716)}
+.sea[data-issue="1"]{--sky0:#091828;--sky1:#27354c;--sky2:#706266;--sky3:#f1b97b;--lunar0:#fff6d8;--lunar1:#ffdc9c;--water0:#487687;--water1:#0d3753;--sail0:#ac1f24}
+.sea[data-issue="2"]{--sky0:#091d2d;--sky1:#173558;--sky2:#327297;--sky3:#e8ced8;--lunar0:#fff;--lunar1:#a7d4f5;--water0:#4784aa;--water1:#144b6a;--sail0:#ea5325}
+.sea[data-issue="3"]{--sky0:#15163a;--sky1:#332654;--sky2:#594770;--sky3:#e18a79;--lunar1:#ff8e72;--water0:#71567b;--water1:#273953;--sail0:#cb3442;--sail1:#8b2635}
+.sea[data-issue="4"]{--sky0:#081418;--sky1:#153938;--sky2:#487952;--sky3:#e6ce89;--lunar1:#eccb85;--water0:#528672;--water1:#153e39;--sail0:#e74f24}
+.sea[data-issue="5"]{--sky0:#05101e;--sky1:#122232;--sky2:#224754;--sky3:#91b4c3;--lunar1:#bdcee0;--water0:#355675;--water1:#123248;--sail0:#a83527}
+.sea[data-issue="6"]{--sky0:#0b192f;--sky1:#24355c;--sky2:#56758e;--sky3:#ddf6fb;--lunar1:#d9fbef;--water0:#6da4b2;--water1:#214968;--sail0:#ab2624}
+.sea[data-issue="7"]{--sky0:#2a0e1b;--sky1:#45212b;--sky2:#9c4b2f;--sky3:#fdbe55;--lunar1:#f7cf5c;--water0:#96614c;--water1:#302d39;--sail0:#bb291f;--sail1:#691511}
+.sea[data-phase="1"]{--sky1:#102c46;--sky2:#394d71;--sky3:#e09579;--water0:#4e6b8b;--lunar1:#ffb170}
+.sea[data-phase="2"]{--sky1:#311e37;--sky2:#7d3a44;--sky3:#d76936;--water0:#7b5656;--lunar1:#ff812e;--sail0:#b52114}
+.sea[data-issue="5"] .glints{background:repeating-linear-gradient(108deg,transparent 0 21px,#cee1e658 21px 22px,transparent 22px 34px);background-size:120px 42px;mask-image:repeating-linear-gradient(175deg,#0005 0 12px,transparent 12px 46px);animation:rainfall 1.8s linear infinite}
+@keyframes rainfall{from{transform:translate(18px,-46px)}to{transform:translate(-18px,46px)}}
+
+
+@media(max-width:670px){
+ .market>.row .nextline{display:grid;grid-template-columns:repeat(auto-fit,minmax(45%,1fr));gap:7px;justify-content:stretch}.nextline .solid{grid-row:1;grid-column:1}.nextline .slip-link{grid-row:1;grid-column:2}.nextline .slip-link,.nextline .solid{font-size:13px;padding:5px 2px;letter-spacing:0}.nextline .solid:only-child{grid-column:1/-1}.stock button{font-size:13px;letter-spacing:0;padding:4px 1px;white-space:nowrap}.market .receipt{padding:6px;letter-spacing:0}
+}
+@media(max-width:370px){
+ .stock button{font-size:12px;letter-spacing:-.02em}.nextline .solid,.nextline .slip-link{font-size:12px}
+}
+
+
+@media(max-width:670px){
+ button.deck,.deck:hover:not(:disabled){bottom:calc(100% + 66px)}
+}
+@media(max-width:670px) and (max-height:725px){
+ :root{--cw:min(17.3vw,9.25svh)}
+ .desk .foot[data-storage="true"]{display:none}
+ .desk .main{padding-bottom:12px}
+ .sea{top:165px;height:calc(100svh - 165px);background:#071e2a}
+ .sea svg{height:calc(100% - 64px)}
+ .mat{grid-template-rows:minmax(51px,1fr) auto auto auto}
+ button.deck,.deck:hover:not(:disabled){bottom:calc(100% + 58px)}
+ .hintbar{max-width:100%;text-wrap:pretty}
+ .desk .rolls{padding-top:0}
+}
+@media(max-width:670px) and (max-height:626px){.main{padding-top:4px}.mat{grid-template-rows:minmax(53px,1fr) auto auto auto}.side{gap:4px 7px}.main .buttons button{min-height:40px}}
+
+
+.number.long{font-size:clamp(16px,1.5vw,26px)}
+@media(min-width:881px){.phase.long b{font-size:clamp(13px,1.32vw,19px)}}
+@media(max-width:880px){
+ .phase.long b{font-size:13px}.ledger-score.long .big{font-size:17px}.ledger-score.long .target{font-size:14px}
+ .mat:has(.sample) .deck{visibility:hidden}
+}
+@media(max-width:480px){.number.long{font-size:14px}.number.long small{display:none}.phase.long b{font-size:12px;letter-spacing:-.04em}.ledger-score.long .big{font-size:16px}.ledger-score.long .target{font-size:13px}}
+@media(max-width:370px){.phase.long b{font-size:11px}.ledger-score.long .big{font-size:14px}.ledger-score.long .target{font-size:12px}}
+
+
+</style>
+</head>
+<body>
+<div class="sea" aria-hidden="true"><div class="light"></div><div class="glints"></div></div><div class="app" id="app"></div>
+<dialog id="window"></dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<noscript>请允许 JavaScript 以运行这款本地纸牌游戏。</noscript>
+<script id="press-engine">
+'use strict';
+const Press=(()=>{
+const SUIT=['♠','♥','♣','♦'],SUITNAME=['黑桃','红桃','梅花','方片'],RANK=['2','3','4','5','6','7','8','9','10','J','Q','K','A'];
+const red=i=>Math.floor(i/13)%2===1, rank=i=>i%13+2, suit=i=>Math.floor(i/13),label=i=>SUIT[suit(i)]+RANK[i%13],pip=i=>rank(i)===14?11:Math.min(rank(i),10);
+const hints=['只计最大的一张牌','同点数的两张牌','两组不同点数的对子','三张同点数的牌','五个连续点数，A 可作 1','五张牌花色相同','三条加一对','四张同点数的牌','同一花色的五连号'];
+const hands=[['高牌',9,1,12,1],['一对',16,2,15,1],['两对',27,3,17,1],['三条',38,4,21,2],['顺子',45,5,26,2],['同花',40,5,23,2],['葫芦',55,6,25,2],['四条',81,7,35,3],['同花顺',125,9,42,4]];
+function classify(played){
+ if(!played.length||played.length>5||new Set(played).size!==played.length)return null;
+ const groups=new Map();
+ for(const i of played){let r=rank(i);if(!groups.has(r))groups.set(r,[]);groups.get(r).push(i)}
+ const ns=[...groups.keys()].sort((a,b)=>a-b), g=[...groups.values()].sort((a,b)=>b.length-a.length||rank(b[0])-rank(a[0]));let k=0, ids=g[0];
+ const straight=ns.length===5&&(ns[4]-ns[0]===4||ns.join(',')==='2,3,4,5,14'),flush=played.length===5&&played.every(i=>suit(i)===suit(played[0]));
+ if(straight&&flush)k=8;else if(g[0].length===4)k=7;else if(g[0].length===3&&g[1]?.length===2)k=6;else if(flush)k=5;else if(straight)k=4;else if(g[0].length===3)k=3;else if(g[0].length===2&&g[1]?.length===2){k=2;ids=g[0].concat(g[1])}else if(g[0].length===2)k=1;
+ if([4,5,6,8].includes(k))ids=played.slice();
+ return {k,ids:played.filter(i=>ids.includes(i))};
+}
+const studio=[['版画室','带一块「反白」印版起步，精简的牌型也能起势。'],['报刊社','多抓一张牌，每关少一次弃牌；开局附赠「网屏」。'],['装帧局','每关开局各补 1 格双色墨；开局附赠「水线」。']];
+const bossList=[['日蚀','红色计分牌不加原始牌点；印记照常生效。'],['切边','每次必须出足 4 或 5 张；不计分的牌也能凑数。'],['退片','本关印版从右向左结算。可在开印前调序。'],['停机','本关只有 3 次出牌机会。'],['暗房','黑色计分牌不加原始牌点；印记照常生效。'],['重影','不可连打同牌型。'],['枯墨','本关禁用耗墨技。出牌仍能积攒油墨。'],['终审','每种牌型在本关首次使用全额计分，重复则总倍率减半。']];
+const phases=['试印','正刊','审印'],issues=['潮痕','逆鹭','灯船','截流','深巷','黑雨','失温','终版'];
+// Each issue crescendos toward a specific audit. No next-day score resets.
+const orderTargets=[
+ [310,435,575], [790,1105,1560], [2130,2930,4100], [5300,6850,9040],
+ [11200,14200,18400], [21300,25100,31900], [36900,43900,56100], [60900,71500,88800]
+],base=orderTargets.map(t=>t[0]);
+function seed32(s){let a=2166136261;for(let k=0;k<s.length;k++){a^=s.charCodeAt(k);a=Math.imul(a,16777619)}return a>>>0}
+function rng(s){let a=seed32(s);return ()=>{a=(a+0x6D2B79F5)|0;let x=a;x=Math.imul(x^x>>>15,x|1);x^=x+Math.imul(x^x>>>7,61|x);return ((x^x>>>14)>>>0)/4294967296}}
+function mix(arr,key){let rnd=rng(key),out=arr.slice();for(let j=out.length-1;j>0;j--){let i=Math.floor(rnd()*(j+1));[out[i],out[j]]=[out[j],out[i]]}return out}
+function order(seed){return mix([0,1,2,3,4,5,6],seed+'|jury').concat(7)}
+function info(g,round=g.round){let a=Math.floor(round/3),p=round%3,judge=order(g.seed)[a];return {a,p,judge,rule:p===2?judge:-1,target:Math.round(orderTargets[a][p]*(g.hard?1.5:1)/5)*5}}
+const inkSkills=[['留墨',0,0,'原样印刷，积攒油墨'],['朱印',2,0,'消耗 2 朱墨，在印版前 +8 倍率'],['墨印',0,2,'消耗 2 玄墨，在印版前 +72 牌点'],['套印',2,2,'消耗两色各 2 格，印版后 ×2.25 倍率']];
+const marks=[['原纸',0,''],['银箔',4,'每次计分 +28 牌点'],['朱砂',5,'每次计分 +5 倍率'],['重刻',6,'额外计入一次原始牌点，再 +2 倍率'],['切除',4,'从本局牌库移除，保留至少 32 张']];
+const plates=[
+ ['反白','计分牌不超过 2 张，+5 倍率',4,0,q=>q.n<=2?{m:5}:{}],
+ ['网屏','每张计分牌 +7 牌点',5,1,q=>({c:q.n*7})],
+ ['水线','本手有两种墨色，+6 倍率',5,0,q=>q.r&&q.b?{m:6}:{}],
+ ['凸版','每次出牌固定 +38 牌点',5,1,()=>({c:38})],
+ ['折光','牌点达到 90，×1.7 倍率',7,2,q=>q.c>=90?{x:1.7}:{}],
+ ['加急','本关首次出牌，×2.1 倍率',6,2,q=>q.first?{x:2.1}:{}],
+ ['灯箱','每张红色计分牌 +3 倍率',5,0,q=>({m:3*q.r})],
+ ['夜校','每张黑色计分牌 +14 牌点',5,1,q=>({c:14*q.b})],
+ ['排字工','每张计分人像牌 +4 倍率',5,0,q=>({m:4*q.faces})],
+ ['软铅','使用一对，两对或葫芦，+9 倍率',6,0,q=>[1,2,6].includes(q.k)?{m:9}:{}],
+ ['铜箔','每张有印记的计分牌 +7 倍率',6,0,q=>({m:7*q.marked})],
+ ['磨石','本局每切除 1 张牌，+13 牌点',5,1,q=>({c:13*q.cuts})],
+ ['骑缝','恰好 5 张计分牌，×1.85 倍率',7,2,q=>q.n===5?{x:1.85}:{}],
+ ['白边','本次只出 1 张，×2.5 倍率',6,2,q=>q.count===1?{x:2.5}:{}],
+ ['压辊','倍率达到 13，×1.65 倍率',8,2,q=>q.m>=13?{x:1.65}:{}],
+ ['机修','剩余每次弃牌 +12 牌点',5,1,q=>({c:12*q.disc})],
+ ['折页','与上手不同牌型，+11 倍率',5,0,q=>q.last!==null&&q.last!==q.k?{m:11}:{}],
+ ['专栏','此牌型本局每印过 2 次，+1 倍率，最多 +30',7,0,q=>({m:Math.min(30,Math.floor(q.uses/2))})],
+ ['年轮','每到新一期，+1 倍率，首期 +3',6,0,q=>({m:3+q.issue})],
+ ['裁缝','每张计分小牌（2–5）+24 牌点',5,1,q=>({c:24*q.low})],
+ ['截稿','最后一次出牌，×2.75 倍率',7,2,q=>q.final?{x:2.75}:{}],
+ ['订金','每次打出顺子以上牌型，领 2 铜字',4,3,q=>q.k>=4?{cash:2}:{}],
+ ['账房','每次过关多领 3 铜字',5,3,()=>({})],
+ ['余晖','每剩余 4 枚铜字，+7 牌点，上限 +70',5,1,q=>({c:7*Math.min(10,Math.floor(q.bank/4))})],
+ ['巡版','后续每关多 1 次弃牌',5,3,()=>({})],
+ ['飞轮','后续每关多 1 次出牌',9,3,()=>({})],
+ ['连印','使用朱印或墨印，×1.9 倍率',6,2,q=>q.skill===1||q.skill===2?{x:1.9}:{}],
+ ['留白','每张不计分的出牌 +2 倍率',4,0,q=>({m:(q.count-q.n)*2})],
+ ['版心','牌点未满 120，补至 120',7,1,q=>({c:Math.max(0,120-q.c)})],
+ ['配重','每张计分 A 或 10，×1.4 倍率',6,2,q=>({x:Math.pow(1.4,q.tens)})],
+ ['共振','打出已升到 4 级的牌型，×1.95 倍率',8,2,q=>q.level>=4?{x:1.95}:{}],
+ ['孤本','本关此前未用此牌型，×1.65 倍率',7,2,q=>q.fresh?{x:1.65}:{}]
+];
+// A subcontract replaces a *future* ordinary order, never a hand already dealt.
+// Its seed depends on the order, not on shop refreshes or the remaining money.
+const contracts=[
+ ['复写纸','按选牌顺序，首张带印记的计分牌会再次触发印记。'],
+ ['藏字盒','至多两张计分牌，且手中留着 J、Q 或 K，+5 倍率。'],
+ ['末班机','本轮最后一次出牌时若弃牌已用尽，×1.6 倍率。'],
+ ['联采购','工坊每次换货少花 2 铜字，最低 1 枚。'],
+ ['回墨槽','每轮首次弃牌若红黑等量，两种墨各补 1 格。'],
+ ['压印纹','每张随手打出、不参与计分的牌，额外 +9 牌点。'],
+ ['单色刊','恰好五张计分牌，且全红或全黑，×1.45 倍率。'],
+ ['连载页','与本轮上一手牌型相同，×1.25 倍率。']
+];
+function signed(g,t){return g.slips.some(x=>x.kind===t)}
+function quotations(seed,round,slips){
+ let open=contracts.map((_,i)=>i).filter(i=>!slips.some(s=>s.kind===i));
+ return mix(open,seed+'|letterpress|'+round).slice(0,2)
+}
+function tender(g){
+ const round=g.round+1;
+ if(g.phase!=='shop'||round>=23||round%3===2||g.slips.length>=3||g.slips.some(s=>Math.floor(s.round/3)===Math.floor(round/3)))return [];
+ return quotations(g.seed,round,g.slips)
+}
+function sign(g,kind){
+ if(!Number.isInteger(kind)||!tender(g).includes(kind))return false;
+ g.slips.push({round:g.round+1,kind});
+ g.round+=2;open(g);return true
+}
+function rerollCost(g){return Math.max(1,3+g.shop.roll-(signed(g,3)?2:0))}
+function initialDisc(g){return (g.studio===1?2:3)+Number(g.tools.includes(24))}
+function recycle(g,ids){
+ return signed(g,4)&&g.disc===initialDisc(g)&&g.pile.length>0&&allowed(g,ids)&&ids.filter(red).length*2===ids.length&&g.ink.some(n=>n<3);
+}
+function pool(g){return Array.from({length:52},(_,i)=>i).filter(i=>g.marks[i]!==4)}
+function draw(g){while(g.hand.length<(g.studio===1?9:8)&&g.pile.length)g.hand.push(g.pile.pop())}
+function open(g){
+ let {rule}=info(g);
+ g.phase='desk';g.hand=[];g.spent=[];g.pile=mix(pool(g),g.seed+'|deck|'+g.round);draw(g);
+ g.left=(rule===3?3:4)+Number(g.tools.includes(25));g.disc=initialDisc(g);
+ g.score=0;g.played=0;g.patterns=[];g.current=null;g.shop=null;g.bonus=0;
+ if(g.studio===2){g.ink=g.ink.map(v=>Math.min(3,v+1))}
+}
+function create(seed='FOUNDRY',studioId=0,hard=false){
+ let g={ver:2,hard:!!hard,seed:String(seed).toUpperCase().replace(/[^A-Z0-9_-]/g,'').slice(0,20)||'FOUNDRY',studio:studio[studioId]?studioId:0,round:0,phase:'desk',bank:5,ink:[1,1],tools:[studio[studioId]?studioId:0],marks:Array(52).fill(0),level:Array(9).fill(1),uses:Array(9).fill(0),history:[],peak:0,waste:0,sales:0,printed:0,total:0,completed:0};
+ g.slips=[];open(g);return g;
+}
+function afford(g,skill){const t=inkSkills[skill];return !!t&&(!skill||info(g).rule!==6)&&g.ink[0]>=t[1]&&g.ink[1]>=t[2]}
+function allowed(g,chosen){return g.phase==='desk'&&Array.isArray(chosen)&&chosen.length>0&&chosen.length<=5&&new Set(chosen).size===chosen.length&&chosen.every(i=>g.hand.includes(i))}
+function stats(g,k){let h=hands[k],up=g.level[k]-1;return [h[1]+h[3]*up,h[2]+h[4]*up]}
+function score(g,chosen,skill=0,detail=true){
+ if(!allowed(g,chosen))return {error:'选 1 至 5 张手牌'};
+ let rule=info(g).rule, data=classify(chosen),{k,ids}=data;
+ if(rule===1&&chosen.length<4)return {error:'切边：至少要打出 4 张牌',k,ids};
+ if(rule===5&&g.patterns.at(-1)===k)return {error:'重影：请改打另一种牌型',k,ids};
+ if(!afford(g,skill))return {error:'墨量不足，或本关枯墨',k,ids};
+ const [c,m]=stats(g,k), r=ids.filter(red).length, b=ids.length-r, n=ids.length;
+ let q={c,m,k,n,r,b,count:chosen.length,skill,first:g.played===0,final:g.left===1,faces:0,low:0,marked:0,tens:0,uses:g.uses[k],fresh:!g.patterns.includes(k),level:g.level[k],last:g.patterns.at(-1)??null,cuts:g.marks.filter(v=>v===4).length,disc:g.disc,bank:g.bank,issue:info(g).a};
+ let steps=[],cash=0;
+ const fmt=(name,what,ix=-1,id=-1)=>{if(detail)steps.push({name,what,c:q.c,m:q.m,ix,id})};
+ fmt(hands[k][0]+' · '+g.level[k]+' 级','基础');
+ let copy=signed(g,0);
+ for(const i of ids){
+  let z=pip(i),muted=(rule===0&&red(i))||(rule===4&&!red(i)),stamp=g.marks[i],txt=muted?'牌点受限':('+'+z+' 点');
+  if(!muted)q.c+=z;
+  if(stamp===1){q.c+=28;txt+=' · +28 点'}
+  if(stamp===2){q.m+=5;txt+=' · +5 倍'}
+  if(stamp===3){if(!muted)q.c+=z;q.m+=2;txt+=(muted?'':' · +'+z+' 点')+' · +2 倍'}
+  q.marked+=Number(stamp!==0);q.low+=Number(rank(i)<=5);q.tens+=Number(rank(i)===10||rank(i)===14);q.faces+=Number([11,12,13].includes(rank(i)));
+  fmt(label(i)+(stamp?' '+marks[stamp][0]:''),txt,-1,i);
+  if(copy&&stamp){
+   copy=false;
+   if(stamp===1){q.c+=28;fmt('复写纸 · '+label(i),'+28 点',-1,i)}
+   if(stamp===2){q.m+=5;fmt('复写纸 · '+label(i),'+5 倍',-1,i)}
+   if(stamp===3){if(!muted)q.c+=z;q.m+=2;fmt('复写纸 · '+label(i),(muted?'':'+'+z+' 点 · ')+'+2 倍',-1,i)}
+  }
+ }
+ if(signed(g,1)&&q.n<=2){
+  const held=g.hand.find(i=>!chosen.includes(i)&&rank(i)>=11&&rank(i)<=13);
+  if(held!==undefined){q.m+=5;fmt('藏字盒 · 留'+label(held),'+5 倍',-1,held)}
+ }
+ if(signed(g,5)&&q.count>q.n){let extra=9*(q.count-q.n);q.c+=extra;fmt('压印纹','+'+extra+' 点')}
+ if(skill===1){q.m+=8;fmt('朱印','+8 倍')}
+ if(skill===2){q.c+=72;fmt('墨印','+72 点')}
+ let seq=g.tools.map((t,i)=>[t,i]);if(rule===2)seq.reverse();
+ for(const [t,ix] of seq){
+  let fx=plates[t][4](q);let words=[];
+  if(fx.c){q.c+=fx.c;words.push('+'+fx.c+' 点')}
+  if(fx.m){q.m+=fx.m;words.push('+'+fx.m+' 倍')}
+  if(fx.x&&fx.x!==1){q.m=Math.round(q.m*fx.x*100)/100;words.push('×'+Number(fx.x.toFixed(4))+' 倍')}
+  if(fx.cash){cash+=fx.cash;words.push('+'+fx.cash+' 铜字')}
+  if(words.length)fmt(plates[t][0],words.join(' · '),ix);
+ }
+ if(signed(g,2)&&q.final&&q.disc===0){q.m=Math.round(q.m*160)/100;fmt('末班机','×1.6 倍')}
+ if(signed(g,6)&&q.n===5&&(!r||!b)){q.m=Math.round(q.m*145)/100;fmt('单色刊','×1.45 倍')}
+ if(signed(g,7)&&q.last===k){q.m=Math.round(q.m*125)/100;fmt('连载页','×1.25 倍')}
+ if(skill===3){q.m=Math.round(q.m*225)/100;fmt('双色套印','×2.25 倍')}
+ if(rule===7&&!q.fresh){q.m=Math.round(q.m*50)/100;fmt('终审 · 重型','×0.5 倍')}
+ let ink=[g.ink[0]-inkSkills[skill][1],g.ink[1]-inkSkills[skill][2]],gain=r>b?0:b>r?1:ink[0]<=ink[1]?0:1;
+ if(ink[gain]===3)gain=-1;else ink[gain]++;
+ const points=Math.floor((q.c*q.m)+1e-7);
+ return {k,ids,points,c:q.c,m:q.m,steps,cash,ink,gain,skill,chosen:chosen.slice()};
+}
+function remove(g,ids){g.hand=g.hand.filter(i=>!ids.includes(i));g.spent.push(...ids)}
+function loseIf(g){
+ let rule=info(g).rule;
+ let blocked=rule===1&&g.hand.length<4;
+ if(rule===5&&g.patterns.at(-1)===0&&(!g.pile.length||!g.disc)){
+  blocked=true;
+  for(let mask=1;mask<(1<<g.hand.length);mask++){
+   let ids=g.hand.filter((_,j)=>mask&(1<<j));
+   if(ids.length<=5&&classify(ids).k!==0){blocked=false;break}
+  }
+ }
+ if(g.left<=0||!g.hand.length||blocked){g.phase='loss';return true}return false;
+}
+function discard(g,ids){
+ if(!g.disc||!allowed(g,ids)||!g.pile.length)return false;
+ if(recycle(g,ids))g.ink=g.ink.map(n=>Math.min(3,n+1));
+ g.disc--;g.waste++;remove(g,ids);draw(g);loseIf(g);return true;
+}
+function offers(g){
+ const avail=plates.map((_,i)=>i).filter(i=>!g.tools.includes(i));
+ let o=mix(avail,g.seed+'|offer|'+g.round+'|'+g.shop.roll).slice(0,3);
+ if(g.shop.roll===0&&g.round===0){let fixed=[3,8,14];if(g.studio!==0)fixed=[9,3,4];o=fixed}
+ g.shop.items=o;
+}
+function close(g){
+ let b=info(g),fee=[4,5,7][b.p],speed=g.left,interest=Math.min(4,Math.floor(g.bank/5)),ledger=g.tools.includes(22)?3:0;
+ g.pay={fee,speed,interest,ledger,total:fee+speed+interest+ledger};g.bank+=g.pay.total;g.completed++;
+ if(g.round===23){g.phase='win';return}
+ g.phase='shop';g.shop={roll:0,items:[],edit:false,lesson:false};offers(g)
+}
+function proof(g,k=-1){
+ // First audit: two kinds of prints, never just one expensive opener.
+ return g.round!==2||new Set(k<0?g.patterns:g.patterns.concat(k)).size>=2
+}
+function play(g,ids,skill=0){
+ const z=score(g,ids,skill,true);
+ if(z.error)return z;
+ g.left--;g.played++;g.printed++;g.ink=z.ink;g.current=z;g.score+=z.points;g.total+=z.points;g.peak=Math.max(g.peak,z.points);g.bank+=z.cash;g.bonus+=z.cash;g.uses[z.k]++;g.patterns.push(z.k);remove(g,ids);
+ g.history.unshift({...z,round:g.round});g.history=g.history.slice(0,12);
+ if(g.score>=info(g).target&&proof(g))close(g);else{draw(g);loseIf(g)}
+ return z;
+}
+function swap(g,index,delta){
+ let n=index+delta;if(!['desk','shop'].includes(g.phase)||!Number.isInteger(n)||!Number.isInteger(index)||!g.tools[n]&&g.tools[n]!==0||g.tools[index]===undefined||Math.abs(delta)!==1)return false;
+ [g.tools[n],g.tools[index]]=[g.tools[index],g.tools[n]];return true
+}
+function sell(g,index){
+ if(g.phase!=='shop'||!Number.isInteger(index)||g.tools[index]===undefined)return false;
+ let t=g.tools.splice(index,1)[0];g.bank+=Math.floor(plates[t][2]/2);g.sales++;return true;
+}
+function buy(g,i){
+ if(g.phase!=='shop'||g.tools.length>=5||!Number.isInteger(i))return false;
+ let t=g.shop.items[i];if(t==null||!plates[t]||g.tools.includes(t)||g.bank<plates[t][2])return false;
+ g.bank-=plates[t][2];g.tools.push(t);g.shop.items[i]=null;return true;
+}
+function reroll(g){
+ if(g.phase!=='shop'||g.bank<rerollCost(g))return false;
+ g.bank-=rerollCost(g);g.shop.roll++;offers(g);return true;
+}
+function lessonPrice(g,k){return 3+Math.ceil(g.level[k]/3)}
+function teach(g,k){
+ if(g.phase!=='shop'||g.shop.lesson||!Number.isInteger(k)||!hands[k]||g.bank<lessonPrice(g,k))return false;
+ g.bank-=lessonPrice(g,k);g.level[k]++;g.shop.lesson=true;return true;
+}
+function edit(g,id,kind){
+ if(g.phase!=='shop'||g.shop.edit||!Number.isInteger(id)||id<0||id>51||!Number.isInteger(kind)||kind<1||kind>4||g.marks[id]===4||g.marks[id]===kind||g.bank<marks[kind][1]||(kind===4&&pool(g).length<=32))return false;
+ g.bank-=marks[kind][1];g.marks[id]=kind;g.shop.edit=true;return true;
+}
+function next(g){if(g.phase!=='shop'||g.round>=23)return false;g.round++;open(g);return true}
+function restore(raw){
+ try{
+  const g=JSON.parse(raw),nat=(x,a=0,b=1e14)=>Number.isSafeInteger(x)&&x>=a&&x<=b,arr=(a,n,b,min=0)=>Array.isArray(a)&&a.length===n&&a.every(i=>nat(i,min,b));
+  if(!g||g.ver!==2||!['desk','shop','win','loss'].includes(g.phase)||typeof g.seed!=='string'||!/^[A-Z0-9_-]{1,20}$/.test(g.seed)||!nat(g.studio,0,2)||!nat(g.round,0,23)||!arr(g.level,9,25,1)||!arr(g.uses,9,120)||!arr(g.marks,52,4)||!arr(g.ink,2,3))return null;
+  if(!['bank','waste','peak','printed','total','score','left','disc','played','sales','bonus','completed'].every(k=>nat(g[k]))||g.left>5||g.disc>4||g.bank>10000||g.completed>24)return null;
+  if(g.slips===undefined)g.slips=[]; // Migrate saved uninterrupted runs.
+  if(!Array.isArray(g.slips)||g.slips.length>3||typeof g.hard!=='boolean')return null;
+  let prev=-1;
+  for(const [i,s] of g.slips.entries()){
+   if(!s||!nat(s.round,1,g.round-1)||s.round%3===2||Math.floor(s.round/3)<=prev||!quotations(g.seed,s.round,g.slips.slice(0,i)).includes(s.kind))return null;
+   prev=Math.floor(s.round/3)
+  }
+  if(g.completed+g.slips.length!==g.round+Number(['shop','win'].includes(g.phase)))return null;
+  if(!Array.isArray(g.tools)||g.tools.length>5||!g.tools.every(t=>nat(t,0,plates.length-1))||new Set(g.tools).size!==g.tools.length)return null;
+  if(!Array.isArray(g.hand)||!Array.isArray(g.pile)||!Array.isArray(g.spent)||g.hand.length>9||!Array.isArray(g.patterns)||g.patterns.length>5||!g.patterns.every(k=>nat(k,0,8)))return null;
+  let all=[...g.hand,...g.pile,...g.spent];if(!all.every(i=>nat(i,0,51))||new Set(all).size!==all.length||pool(g).length<32)return null;
+  if(g.phase==='desk'&&(!g.hand.length||g.left===0||all.length!==pool(g).length||all.some(i=>g.marks[i]===4)))return null;
+  if(g.phase==='shop'&&(!g.shop||!Array.isArray(g.shop.items)||g.shop.items.length!==3||!g.shop.items.every(i=>i===null||nat(i,0,plates.length-1))||!nat(g.shop.roll,0,100)))return null;
+  if(['shop','win'].includes(g.phase)&&(!g.pay||!['fee','speed','interest','ledger','total'].every(k=>nat(g.pay[k]))))return null;
+  if(!Array.isArray(g.history)||g.history.length>12||g.history.some(z=>!nat(z.k,0,8)||!nat(z.round,0,23)||!nat(z.points)||!Array.isArray(z.chosen)||!z.chosen.every(i=>nat(i,0,51))||!Array.isArray(z.steps)||!z.steps.every(t=>typeof t.name==='string'&&typeof t.what==='string'&&Number.isFinite(t.c)&&Number.isFinite(t.m))))return null;
+  g.current=g.played>0?g.history[0]||null:null;
+  return g;
+ }catch(_){return null}
+}
+return {proof,SUIT,SUITNAME,RANK,red,rank,suit,label,pip,hints,hands,classify,studio,bossList,phases,issues,base,info,inkSkills,marks,plates,contracts,signed,tender,sign,rerollCost,recycle,pool,draw,open,create,afford,allowed,stats,score,discard,play,swap,sell,buy,reroll,lessonPrice,teach,edit,next,restore};
+})();
+</script>
+<script id="press-ui">
+'use strict';
+(()=>{
+// Independent relief illustration. The sea is drawn once; only light on the water moves.
+function inkHarbor(){
+ let seed=6021;
+ const rand=()=>((seed=Math.imul(seed,1664525)+1013904223>>>0)/4294967296),
+       n=v=>Math.round(v*10)/10, many=(q,fn)=>Array.from({length:q},(_,i)=>fn(i)).join(''),
+       group=(x,y,s,m)=>`<g transform="translate(${x} ${y}) scale(${s})">${m}</g>`,
+       path=(d,c,a=1)=>`<path fill="${c}" opacity="${a}" d="${d}"/>`, line=(d,c,w=1,a=1)=>`<path fill="none" stroke="${c}" stroke-width="${w}" opacity="${a}" d="${d}"/>`,
+       dot=(x,y,r,c,a=1)=>`<circle cx="${n(x)}" cy="${n(y)}" r="${n(r)}" fill="${c}" opacity="${a}"/>`;
+ const silk='#efca83',ash='#8bb6a0',night='#061d2a',jade='#286264',paper='#fff2c1',clay='#f56f32';
+ function tower(x,y,s,floors){
+  let t=path('M-17 4L-14 -'+floors*20+'H14L18 4Z',night);
+  for(let i=0;i<floors;i++){
+   let w=33-i*2,h=13;
+   t+=group(0,-i*20,1,path(`M-${w} -${h+4}Q-24 -${h+1} -12 -${h+7}L0 -${h+18} 14 -${h+6}Q24 -${h} ${w} -${h+4}L${w-8} -10H-${w-8}Z`,night)+
+     line(`M-${w} -${h+4}Q-24 -${h+1} -12 -${h+7}L0 -${h+18} 14 -${h+6}Q24 -${h} ${w} -${h+4}`,silk,1,.63)+
+     many(5,j=>path(`M${j*5-11} -9h2v5h-2Z`,silk,rand()>.45?.84:.09)));
+  }
+  return group(x,y,s,t+line(`M0 -${floors*20}v-27`,night,2)+dot(0,-floors*20-22,3,night))
+ }
+ function island(x,y,s,col,hatch){
+  return group(x,y,s,
+   path('M-12 0L8 -18 15 -14 26 -27 38 -28 59 -66 68 -68 75 -89 98 -113 111 -165 119 -151 131 -162 137 -159 144 -173 160 -168 163 -182 174 -163 178 -160 186 -117 193 -109 206 -58 239 -20 268 0Z',col)+
+   path('M0 0L55 -26 104 -69 125 -126 136 -149 145 -167 157 -156 166 -174 160 -126 149 -85 153 -58 162 -67 160 -5Z',hatch,.29)+
+   many(28,i=>{
+    let a=Math.round(110+rand()*76),b=Math.floor(Math.abs(a-159)*.7+rand()*64)-159;
+    return line(`M${a} ${b}q-7 13 -10 38l-14 34 -21 19`,hatch,n(.6+rand()*1.6),.35)
+   }))
+ }
+ function sail(x,y,s){
+  // The batten seams are hand-cut, alternating red, umber and vermilion.
+  let cloth=path('M0 0Q-55 5 -104 48Q-61 96 -82 181Q-29 164 28 188Q0 125 21 37Z','url(#silkSail)');
+  cloth+=path('M0 0Q-39 10 -40 84T-39 166L-82 181Q-61 96 -104 48Q-55 5 0 0','url(#thread)',.6);
+  cloth+=many(11,i=>{
+   let t=i/10;
+   return line(`M${n(-104+22*t+69*t*(1-t))} ${n(48+133*t)}Q-46 ${n(2+150*t)} ${n(2+20*t+6*t*t)} ${n(3+t*184)}`,i===0?night:'#571f16',i%3?1.45:2.4,.93)
+  });
+  return group(x,y,s,line('M0 -16V224',night,4)+line('M-2 -16V224',silk,1)+path('M-1 -12Q19 -28 57 -18Q40 -17 38 -13Q26 -15 2 -5Z','#ed6032')+
+   cloth+line('M0 0Q-55 5 -104 48Q-61 96 -82 181Q-29 164 28 188Q0 125 21 37Z',night,2)+
+   line('M0 1L-2 185M-10 7L-12 183','#57291c',2.5)+line('M-6 11L-9 180M-82 181L-8 206 27 184',silk,1,.82)+
+   line('M-104 48Q-69 104 -83 180L-112 210M21 39L36 170 63 206',night,1.3,.82))
+ }
+ function junk(){
+  return group(837,455,1.12,line('M-179 -9L12 -221 126 -51M-113 -97L16 -195 163 -17M-153 -10L-72 -154 115 -43',night,1.4,.8)+sail(-64,-145,.65)+sail(12,-205,.94)+sail(92,-128,.58)+
+   path('M-172 -39L-109 -22Q-83 -16 -30 -17H49L75 -37H104L126 -47 151 -50 129 -4 108 8H-99Q-139 -2 -172 -39Z',night)+
+   line('M-172 -38L-108 -20Q-78 -14 -26 -15H57L79 -30H110L144 -45M-143 -20Q-51 5 128 -14',silk,2,.9)+
+   many(20,i=>path(`M${i*11-104} ${i>14?-16:-12}h5v5h-5Z`,i%4?clay:paper,rand()>.38?.94:.28))+
+   line('M-164 -47L-101 -27Q-65 -21 -26 -23H51L72 -44H113L144 -51M-223 -65L-107 -20',night,3)+
+   many(10,i=>line(`M${i*18-106} -26v9`,night,2))+
+   line('M-215 -61L-167 -76 -103 -59M-210 -61L15 -148M-64 -149L-57 -178 16 -192M13 -199L115 -118 142 -50',night,1.2,.78)+
+   [-117,-63,28,61,113].map((x,i)=>group(x,i===4?-39:-23,.8,dot(0,0,18,'url(#lamp)')+dot(0,0,4,silk))).join('')+
+   path('M-144 -3Q-94 10 -28 6Q83 2 162 3Q44 18 -144 -3Z',ash,.89)
+  )
+ }
+ function foam(x,y,s,c,d){
+  // Stripe groups share a single curved backbone but no duplicated surface.
+  let w=path('M-65 150Q87 171 164 46Q211 -27 268 29Q206 5 175 60Q130 166 406 224H-65Z',c);
+  for(let i=0;i<23;i++){
+   let t=i/22;
+   w+=line(`M-88 ${156+i*3} Q${94+i*5} ${180+i*3} ${169+i} ${60+i*4} Q${185+i} ${22+i*6} ${218+i*4} ${18+i*8}`,d,i%4?1.1:2.3,n(.18+rand()*.48))
+  }
+  w+=path('M98 122Q132 100 161 43Q173 15 206 14Q224 -6 267 24L244 19 260 30Q235 19 218 33Q229 22 207 30Q192 32 187 45L190 35 168 55 168 48 154 77 154 65 127 98 139 78Z',d,.88);
+  w+=many(43,()=>dot(140+rand()*128,Math.pow(rand(),2)*-30+33,1+rand()*2.5,d,n(.23+rand()*.71)));
+  return group(x,y,s,w)
+ }
+ const reefs=many(22,i=>island(Math.round(i*77-84),442+Math.round(rand()*27),n(.19+Math.abs(i-11)/22+rand()*.31),'#28565b','#87aa92'));
+ const flecks=many(105,()=>{let x=n(rand()*1520),y=n(rand()*430);return dot(x,y,.4+rand()*1.2,silk,n(rand()*.8+.14))});
+ const highCloud=many(16,i=>{
+  let x=n(rand()*1440),y=n(210+rand()*221),s=n(.28+rand()*1.2);
+  return group(x,y,s,path('M-146 0Q-58 4 -49 -3Q-40 -9 -27 -6Q-15 -14 0 -11Q25 -10 22 -5L107 -1 15 -1 7 2 -50 3Z',i%2?silk:ash,i%2?.32:.23)+line('M-53 6H43M-112 -3H-77M63 -5H134',paper,1,.3))
+ });
+ const reflections=many(550,i=>{
+  let y=448+Math.pow(rand(),1.7)*332,x=rand()*1600-50,b=Math.abs(x-882)<(y-410)*.4+rand()*61;
+  return path(`M${n(x)} ${n(y)}q${n(rand()*14)} -4 ${n(rand()*62+10)} 0q-17 ${n(rand()*(y-430)*.024)} -36 .9Z`,b?(i%2?silk:clay):i%4?ash:'#0b3037',n(b?.7*rand()+.2:.36*rand()+.1))
+ });
+ const birds=many(9,i=>group(n(427+rand()*216),n(231+rand()*145),n(.45+rand()*.45),path('M-29 -12Q-14 -12 -2 -3Q8 -18 33 -16Q11 -12 0 3Q-10 -6 -29 -12Z',i<7?night:paper,.94)));
+ let fog='';
+ for(let i=0;i<8;i++)fog+=line(`M-12 ${433+i*3}Q645 ${432+i*5} 1515 ${433+i*3}`,ash,i%3?1:2,.43);
+ return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000" preserveAspectRatio="xMidYMid slice">
+ <defs>
+ <linearGradient id="atmos" x2="0" y2="1"><stop stop-color="#051c2b"/><stop offset=".18" stop-color="#0c3c46"/><stop offset=".36" stop-color="#357470"/><stop offset=".48" stop-color="#eca861"/><stop offset=".52" stop-color="#215854"/><stop offset="1" stop-color="#05161e"/></linearGradient>
+ <linearGradient id="ocean" x2="0" y2="1"><stop stop-color="#41857c"/><stop offset=".22" stop-color="#0b494e"/><stop offset=".6" stop-color="#082636"/><stop offset="1" stop-color="#041823"/></linearGradient>
+ <linearGradient id="sun" x1="0" x2=".1" y2="1"><stop stop-color="#fff4ae"/><stop offset=".68" stop-color="#ffb753"/><stop offset="1" stop-color="#fd6934"/></linearGradient>
+ <linearGradient id="silkSail" x2=".85" y2=".1"><stop stop-color="#ffc55e"/><stop offset=".37" stop-color="#fa692c"/><stop offset=".8" stop-color="#d23920"/><stop offset="1" stop-color="#9b2716"/></linearGradient>
+ <radialGradient id="lamp"><stop stop-color="#fff6ac"/><stop offset=".45" stop-color="#f5a33d" stop-opacity=".42"/><stop offset="1" stop-color="#fc9545" stop-opacity="0"/></radialGradient>
+ <pattern id="thread" width="3.2" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(7)"><path d="M1 0V5" stroke="#451b15" stroke-width=".8" opacity=".5"/></pattern>
+ <pattern id="screen" width="3" height="3" patternUnits="userSpaceOnUse" patternTransform="rotate(-15)"><circle cx="1" cy="1" r=".76" fill="#01141b" opacity=".26"/></pattern>
+ </defs>
+ <rect width="1500" height="1000" fill="url(#atmos)"/>
+ ${dot(881,370,427,'url(#lamp)',.57)}${flecks}
+ ${many(86,i=>`<g transform="rotate(${i*360/86} 881 369)">${path(`M878 254L881 ${i%2?115:71} 884 254Z`,'#ffdc7c',i%4?.078:.17)}</g>`)}
+ <circle cx="881" cy="369" r="134" fill="none" stroke="#ffdf8e" stroke-width="1" opacity=".72"/>
+ <circle cx="881" cy="369" r="146" fill="none" stroke="#ffdf8e" stroke-width=".8" opacity=".41" stroke-dasharray="2 3"/>
+ ${dot(881,369,123,'url(#sun)')}${many(13,i=>line(`M757 ${390+i*6}h250`,'#f8773f',n(.6+i/6),.35))}
+ ${reefs}${highCloud}${birds}${fog}
+ <rect y="448" width="1500" height="552" fill="url(#ocean)"/>
+ ${reflections}${junk()}
+ ${island(205,487,.86,'#154448','#5f9080')}${island(332,476,.49,'#154448','#8eb69b')}${tower(391,427,.52,3)}
+ ${island(1052,479,.73,'#1c4848','#5f917a')}${tower(1165,368,.82,5)}${island(1149,522,1.39,'#0a3035','#369683')}
+ ${island(-144,545,1.96,'#0b343d','#399285')}${tower(164,221,1.19,4)}${tower(238,329,.97,3)}
+ ${island(-109,620,1.48,'#06202d','#328678')}${island(1245,624,1.68,'#09232d','#38867c')}
+ ${foam(164,485,1.06,'#0d4149','#65a59b')}${foam(-36,429,1.92,'#093a42','#73b2a4')}
+ <g transform="translate(1500 0) scale(-1 1)">${foam(148,538,1.36,'#092e3a','#4d9b8e')}${foam(-108,428,1.76,'#06303d','#7cb59f')}</g>
+ ${foam(469,601,.92,'#062732','#326f77')}${foam(140,630,1.48,'#08232f','#277179')}${foam(-17,649,1.59,'#08262f','#235e63')}
+ <rect width="1500" height="1000" fill="url(#screen)"/>
+ </svg>`
+}
+const scenery=typeof document.querySelector==='function'&&document.querySelector('.sea');
+if(scenery)scenery.insertAdjacentHTML('afterbegin',inkHarbor());
+
+
+const P=Press,$=id=>document.getElementById(id),root=$('app'),win=$('window'),key='blacktide.ink.v3',historyKey=key+'.records',settingsKey=key+'.settings';
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;');
+let storage=true;
+function read(k){try{return localStorage.getItem(k)}catch(_){storage=false;return null}}
+function save(k,v){
+ try{
+  const value=JSON.stringify(v);
+  if(k===key){
+   const last=read(k);
+   if(last&&last!==value&&P.restore(last)){
+    try{localStorage.setItem(key+'.bak',last)}catch(_){}
+   }
+  }
+  localStorage.setItem(k,value)
+ }catch(_){storage=false}
+}
+function json(s){try{return JSON.parse(s)}catch(_){return null}}
+let guided=true,previousScene='';let raw=read(key),res=P.restore(raw),backup=raw&&!res?P.restore(read(key+'.bak')):null,g=res||backup||P.create(),prefs=json(read(settingsKey))||{},sound=!!prefs.sound,fast=!!prefs.fast,sortMode=Number(prefs.sort===1),records=json(read(historyKey));
+if(!Array.isArray(records))records=[];
+let dealtRound=-1,dealtHand=[],liftId=-1;
+let choice=[],skill=0,ani=null,timer=0,phaseTick=0,audio=null,toastTimer=0,formType=0,cardTarget=-1,lesson=1;
+const reduced=typeof matchMedia==='function'&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+function prefsSave(){save(settingsKey,{sound,fast,sort:sortMode})}
+const cn=n=>Number(n).toLocaleString('zh-CN',{maximumFractionDigits:2});
+const pad=n=>String(n).padStart(2,'0');
+const colors=['#f7ab90','#94dcc8','#f3ce87','#cbbae9'],typeNames=['倍率','牌点','乘算','资源'],roman=['Ⅰ','Ⅱ','Ⅲ','Ⅳ','Ⅴ'];
+function callout(s){$('toast').textContent=s;clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').textContent='',2600)}
+function beep(hz=480,duration=.07,kind='sine'){
+ if(!sound)return;
+ try{const C=window.AudioContext||window.webkitAudioContext;audio=audio||new C();if(audio.state==='suspended')audio.resume().catch(()=>{});let t=audio.currentTime,o=audio.createOscillator(),a=audio.createGain();o.type=kind;o.frequency.setValueAtTime(hz,t);o.frequency.exponentialRampToValueAtTime(hz*1.035,t+duration);a.gain.setValueAtTime(.0001,t);a.gain.exponentialRampToValueAtTime(.042,t+.005);a.gain.exponentialRampToValueAtTime(.0001,t+duration);o.connect(a);a.connect(audio.destination);o.start();o.stop(t+duration+.01)}catch(_){}
+}
+const btn=(a,label,cls='',disabled=false,extra='')=>`<button type="button" class="${cls}" data-a="${a}" ${disabled?'disabled':''} ${extra}>${label}</button>`;
+const idx=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('');
+const emblem=`<svg class="brandmark" viewBox="0 0 66 66" aria-hidden="true"><circle fill="#a03426" stroke="#f7bd72" cx="33" cy="33" r="31"/><circle fill="none" stroke="#ffd084" cx="33" cy="33" r="27" stroke-dasharray="1 2"/><path d="M34 9V43M32 13Q21 15 15 25Q19 28 16 36L31 33ZM38 20Q49 24 51 34L38 31ZM12 37Q32 44 54 36L47 43Q35 47 20 44Z" fill="#ffe5a1" stroke="#ffe5a1" stroke-width="1.6"/><path d="M16 24L31 19M17 30L31 25M18 33L31 30M38 26L48 29" stroke="#a03426" stroke-width="2"/><path d="M17 48Q23 45 30 49T49 48M22 52Q29 51 33 53T46 52" fill="none" stroke="#ffe5a1" stroke-width="1.9"/></svg>`;
+const cuts=[
+ // Each die has an individually cut silhouette, plus a common engraved border.
+ 'M5 51Q14 44 31 43Q46 40 45 27Q35 20 19 18Q27 22 42 28Q37 31 25 29Q30 34 41 36L25 39Q33 43 49 40Q42 52 26 53L24 56L5 51ZM45 38Q60 42 63 56Q69 69 78 53Q77 73 65 72Q57 71 50 57Q42 51 37 50L28 55L42 45ZM70 62L83 62 74 66ZM37 46Q34 36 17 20Q43 22 55 41L76 30Q70 46 51 46Z',
+ 'M9 55L41 13 76 50 49 74 9 55ZM21 44L60 64M33 27L72 53M16 51L52 25M30 62L64 38M43 70L71 48M40 16L19 57M40 16L31 63M40 16L47 70M40 16L65 58',
+ 'M14 16L34 11 74 17 53 23 49 47Q48 61 72 71L36 70 12 63Q39 60 30 44L23 20M32 24L38 54M44 25L42 54M23 62Q47 54 64 67',
+ 'M17 23H70V29H17ZM25 31H31V65H25ZM58 31H64V65H58ZM15 66H74V71H15ZM37 17H51V42H37ZM32 43H56V51H32ZM29 58H61V63H29ZM21 14L67 20M35 12H53',
+ 'M9 37L25 18H61L77 37 43 70ZM9 37H77M43 70L27 37 43 18 59 37ZM25 18L27 37M61 18L59 37M15 52L4 58M68 50L80 58',
+ 'M39 20Q53 15 73 32L67 32 72 43 59 42Q42 58 34 50L25 69 9 66 22 64 24 44 9 31 25 37ZM33 24L18 12 32 16ZM48 51L63 59 52 71 57 61 38 51M45 29H50L55 35M57 24L58 11 62 27',
+ 'M43 8V18M32 17H55V23H32ZM28 24C8 33 14 53 28 59H58C78 52 76 29 58 24Z M42 24V60M31 25Q23 46 32 58M56 25Q64 37 55 58M32 60H55V63H32ZM43 63V75M39 69V73M47 69V73',
+ 'M43 8V19L22 29 13 27 24 33H65L74 28 65 29 43 19ZM30 33H57V40L17 45 25 49H63L71 44 57 40ZM29 49H58V55L13 61 23 65H65L74 60 58 55ZM27 65V71H61V65M40 35V38M40 51V54',
+ 'M21 72Q16 66 26 48L39 45 38 39Q26 32 31 23Q26 16 32 12L49 12 56 19 49 27 54 34 48 34 46 41 44 45 65 55 70 71ZM18 23L58 19 64 24 20 28ZM36 47L48 65 53 50M40 27L48 29M62 11L45 20M23 55L37 71',
+ 'M30 71Q32 60 40 53L28 42 17 42 15 31 31 33 39 43 45 37 42 22 27 19 36 10 52 11 65 20 57 26 50 24 52 38 68 31 74 37 61 46 51 47 47 57 58 69ZM23 68H68V72H23Z',
+ 'M13 33Q30 13 61 29Q73 41 56 56Q34 72 24 38Q15 40 10 49Q10 40 13 33ZM29 20L47 12 57 20ZM55 58Q49 62 51 72L62 64 72 68 70 51ZM22 30L26 32M33 29Q28 37 35 44M40 29Q36 39 44 47M49 33Q43 41 52 47',
+ 'M6 66L22 32 33 40 45 11 57 33 62 28 80 66ZM36 33L41 36 48 25 49 35 55 30M15 58L28 43 34 56 42 39 49 61 64 39 71 62M12 70H75',
+ 'M27 67L52 14 62 10 62 21 30 68 14 74ZM55 18L51 27M18 24Q63 18 68 41T45 59Q24 54 11 59T18 71',
+ 'M19 42Q17 18 38 14Q60 6 68 27L40 22 36 33Q59 34 71 58L50 49 58 69Q38 61 28 43Q21 28 40 16L18 13 5 26ZM35 16L37 17M35 62L23 73M40 64L30 74',
+ 'M16 23Q26 10 44 17L68 22 75 33 66 44 35 38 21 41 13 30ZM19 25L26 21 31 28 25 35 18 30ZM14 53Q19 41 32 46L67 50 73 60 67 68 24 67 15 63ZM19 53L25 51 30 56 26 62 19 60ZM34 20L63 26M35 53L65 57',
+ 'M39 11H47L50 19 59 22 66 17 72 23 67 31 70 39 78 40 78 49 70 51 66 59 70 66 63 72 56 67 48 70 46 78 38 78 36 69 28 66 21 70 15 64 20 57 17 49 10 47 10 39 18 36 21 29 16 22 22 16 31 21 36 19ZM58 44A15 15 0 1 1 28 44A15 15 0 0 1 58 44',
+ 'M9 48L34 53 43 16 53 54 77 47 60 65 27 65ZM43 17L18 47 35 47ZM43 17L68 45 53 45ZM26 71H58M43 53V66',
+ 'M21 48H46L53 55V70H15V55ZM26 37H42V45H26ZM33 54Q55 7 73 13L69 28 57 33 65 35 47 43ZM48 33L63 20',
+ 'M43 12Q70 14 74 41Q78 65 44 73Q18 74 13 45Q9 17 43 12ZM38 19Q65 18 66 44Q63 63 45 65Q22 67 21 44Q19 21 38 19ZM40 30Q56 25 56 44Q54 56 43 58Q29 58 29 43Q28 29 40 30ZM42 42L74 33M31 70L38 57',
+ 'M38 55A13 13 0 1 1 13 55A13 13 0 0 1 38 55ZM72 55A13 13 0 1 1 47 55A13 13 0 0 1 72 55ZM30 47L64 10Q66 25 38 55ZM54 47L22 10Q20 25 47 55ZM40 39H46',
+ 'M23 13H65V20H23ZM23 66H65V73H23ZM26 20Q28 35 41 42Q24 57 26 66H62Q63 54 47 42Q61 33 62 20ZM32 29H56L44 38ZM32 62L44 51 56 62Z',
+ 'M74 43A31 31 0 1 1 12 43A31 31 0 1 1 74 43M67 43A24 24 0 1 1 19 43A24 24 0 1 1 67 43M35 35H51V51H35ZM43 22V29M43 58V65M22 43H29M58 43H65',
+ 'M13 20H73V66H13ZM13 38H73M23 20V66M36 20V66M50 20V66M63 20V66M19 27H27V32H19ZM32 44H40V49H32ZM46 55H54V60H46ZM59 42H67V47H59Z',
+ 'M17 41A26 26 0 1 1 69 41ZM9 47H77M17 54H69M19 61H29L32 59 43 61H68M33 67H53M44 7V1M21 17L14 10M66 17L73 10',
+ 'M31 67L38 32 34 31V24L43 12 52 24V31L48 32 55 67ZM31 32H56M34 24H52M12 67H74M22 73H64M58 26L79 14V36ZM29 26L6 14V36Z',
+ 'M71 43A28 28 0 1 1 15 43A28 28 0 0 1 71 43M52 43A9 9 0 1 1 34 43A9 9 0 1 1 52 43M43 7V79M7 43H79M17 17L69 69M17 69L69 17',
+ 'M15 37Q15 8 41 12Q69 15 52 41L46 48Q30 56 29 41L37 31Q43 28 43 35L45 25Q27 17 25 44ZM71 50Q71 79 45 75Q17 72 34 46L40 39Q56 31 57 46L49 56Q43 59 43 52L41 62Q59 70 61 43Z',
+ 'M43 63Q16 42 43 13Q70 42 43 63ZM43 63Q20 63 14 26L35 41M43 63Q64 64 73 26L52 39M43 63Q16 73 7 48L22 52M43 63Q70 73 79 48L64 52M23 69H63',
+ 'M43 68C30 55 7 45 11 28C16 10 36 13 43 23C52 12 70 10 75 28C79 45 60 55 43 68ZM43 23L29 45 43 68 58 45ZM15 36L29 45 58 45 73 36',
+ 'M43 10V64M19 23L67 23M43 10L37 17H49ZM6 48L19 23 33 48Q20 62 6 48ZM52 48L67 23 80 48Q68 62 52 48ZM28 69H58M18 74H68M6 48H33M52 48H80',
+ 'M41 15V9H45V15C65 20 56 49 70 55L72 60H14L16 55C30 49 21 20 41 15ZM33 63Q43 78 53 63M25 51H61M30 31H56M21 13Q3 26 16 42M65 13Q83 26 70 42',
+ 'M15 18Q25 13 41 20L71 13V63Q56 60 43 70Q28 60 15 63ZM43 22V65M22 29L35 32M22 37L35 40M22 45L35 48M50 32L64 28M50 41L64 37M50 50L64 46'
+];
+function badge(i){
+ const shades=[['#a43322','#ef7542'],['#0e4860','#539594'],['#674124','#b87b34'],['#56365b','#98546c']][P.plates[i][3]];
+ const [lo,hi]=shades,ivory='#ffe5a3',lineTint='#18262a';
+ const sun=idx(24,j=>`<path transform="rotate(${j*15} 43 46)" d="M41 23L43 ${j%2?5:12} 45 23Z" fill="${j%2?hi:ivory}" opacity=".45"/>`);
+ const border=`<path fill="none" stroke="${ivory}" stroke-width="1.35" d="M4 14L14 4H72L82 14V94L72 104H14L4 94ZM7 16L16 7H70L79 16V92L70 101H16L7 92Z"/>`;
+ let art=i===0?`<path fill="#101e29" d="M5 63Q17 51 37 49Q18 38 18 18L41 31 49 41 63 27 79 27 65 31 55 48 49 59 30 59 13 68 21 59Z"/><path fill="#fff3c9" d="M8 58L28 48 42 45 54 36 62 26 68 29 63 32 57 44 53 52 46 55 32 56 17 65 23 56Z"/><path fill="#fff0cd" stroke="#162b30" stroke-width="1.35" d="M42 52Q24 51 7 26L21 30 10 21 25 26 16 15 32 21Q42 30 47 46Z"/><path fill="#172a33" d="M17 15L30 25 11 21 28 33 7 26 31 43 24 32 40 40 32 26Z"/><path d="M18 72L40 55M21 76L44 55M54 40L62 29" fill="none" stroke="#142030" stroke-width="1.5"/><circle cx="64" cy="29" r="1.3" fill="#d33920"/>`:`<g transform="translate(3 5) scale(.93)"><path d="${cuts[i]}" fill="${lineTint}" stroke="${lineTint}" stroke-linejoin="round" stroke-width="4.2"/><path d="${cuts[i]}" fill="${lineTint}" fill-rule="evenodd" stroke="${ivory}" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.7"/></g>`;
+ return `<svg class="mark" viewBox="0 0 86 108" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect width="86" height="108" rx="5" fill="${lo}"/><circle cx="43" cy="47" r="30" fill="${hi}"/>${sun}${art}<path fill="#0a2430" d="M5 76L29 66L36 71L59 62L81 75V104H5Z"/>${idx(6,j=>`<path d="M7 ${75+3*j}Q13 ${70+3*j} 24 ${75+3*j}T45 ${75+3*j}T67 ${75+3*j}T79 ${75+3*j}" fill="none" stroke="${j%2?silkTint:hi}" stroke-width=".85"/>`)}${border}</svg>`
+}
+const silkTint='#f3d598';
+function back(){
+ const wheel=idx(16,j=>`<g transform="rotate(${j*22.5} 50 71)"><path d="M50 71L45 52 50 ${j%2?39:30} 55 52Z" fill="${j%2?'#a23524':'#e7ac5b'}" stroke="#f8d68d" stroke-width=".8"/><path d="M50 55L50 37" stroke="#8f392a" stroke-width=".8"/></g>`);
+ const ripples=idx(8,j=>`<path d="M11 ${11+3*j}Q20 ${6+3*j} 30 ${11+3*j}T50 ${11+3*j}T70 ${11+3*j}T89 ${11+3*j}" stroke="#f7bd66" fill="none" stroke-width="1.05"/>`);
+ return `<svg viewBox="0 0 100 142" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" rx="6" width="96" height="138" fill="#942b20" stroke="#fff1c7" stroke-width="4"/><path d="M7 8H93V134H7ZM10 9H90V132H10Z" stroke="#fcda8e" fill="none"/>${ripples}<g transform="rotate(180 50 71)">${ripples}</g><circle cx="50" cy="71" r="37" stroke="#ffc06d" fill="#0d313c" stroke-width="2"/><circle cx="50" cy="71" r="34" stroke="#f8d68d" fill="none" stroke-dasharray="1 2"/>${wheel}<circle cx="50" cy="71" r="14" fill="#87251a" stroke="#ffdb87" stroke-width="1.7"/><path fill="#ffdf97" d="M50 59L58 71 50 83 42 71Z"/><path fill="#223842" d="M50 65L54 71 50 77 46 71Z"/></svg>`
+}
+const suitPath=['M0 -11C-3 -7 -10 -4 -10 2C-10 7 -5 10 -1.5 6L-2 8L-5 11H5L2 8L1.5 6C5 10 10 7 10 2C10 -4 3 -7 0 -11Z','M0 10Q-10 1 -10 -4A5.48 5.48 0 0 1 0 -7A5.48 5.48 0 0 1 10 -4Q10 1 0 10Z','M-3 -1A5.5 5.5 0 1 1 3 -1A5.5 5.5 0 1 1 1 5L2 8L5 11H-5L-2 8L-1 5A5.5 5.5 0 1 1 -3 -1Z','M0 -11L8.5 0L0 11L-8.5 0Z'];
+function suitIcon(id,x,y,s=1,inv=false){return `<path d="${suitPath[P.suit(id)]}" transform="translate(${x} ${y}) scale(${s}) ${inv?'rotate(180)':''}"/>`}
+
+function cardArt(id){
+ const v=P.rank(id),r=P.RANK[id%13],s=P.SUIT[P.suit(id)],stamp=g.marks[id];
+ let corner=`<text x="14.5" y="23.75" font-size="${v===10?20:25}" font-weight="700" font-family="Georgia,Times New Roman,serif" letter-spacing="-1.45" text-anchor="middle">${r}</text>${suitIcon(id,15,35,.78)}`;
+ let art='';
+ if(v<=10){
+  let pair=(y)=>[35,65].map(x=>suitIcon(id,x,y,v<=6?1.05:.88,y>72)).join(''),one=(y)=>suitIcon(id,50,y,v<=3?1.41:v<=5?1.13:.91,y>72);
+  if(v<4)art=one(31)+(v===3?one(71):'')+one(111);
+  else{
+    art=pair(27)+pair(115);
+    if(v===5||v===9)art+=one(71);
+    if(v>=6&&v<=8)art+=pair(71);
+    if(v===7||v===8)art+=one(49);
+    if(v===8)art+=one(93);
+    if(v===9||v===10)art+=pair(56)+pair(86);
+    if(v===10)art+=one(42)+one(101);
+  }
+ }else{
+const navy=['#153146','#af2923','#115548','#af2923'][P.suit(id)],accent=['#b43520','#12475a','#a44028','#233b63'][P.suit(id)],amber='#e1952d',paper='#faefd4';
+  if(v===14){
+   let rays=Array.from({length:16},(_,j)=>`<g transform="rotate(${j*22.5} 50 71)"><path d="M47 51L50 ${j%4===0?25:j%2?41:33} 53 51L50 47Z" fill="${j%2?amber:navy}"/><path d="M50 47V${j%4===0?27:j%2?43:35}" fill="none" stroke="${paper}" stroke-width=".8"/></g>`).join('');
+   art=`<circle cx="50" cy="71" r="34" fill="none" stroke="${amber}"/><circle cx="50" cy="71" r="28" fill="none" stroke="${amber}" stroke-dasharray="1 3"/>${rays}<circle cx="50" cy="71" r="21" fill="none" stroke="${navy}"/>${suitIcon(id,50,71,1.59)}`;
+  }else{
+   // Double-headed engravings: apprentice, editor, and master printer.
+   const head=v===11?`<path d="M34 36Q37 18 58 25L68 32 49 34 38 40Z" fill="${accent}"/><path d="M32 39L62 31 69 35 35 43Z" fill="${amber}"/><path d="M39 33Q37 20 28 21Q28 29 39 33" fill="${navy}"/>`:v===12?`<path d="M33 35Q34 23 43 21L49 15 54 20Q64 22 63 36L48 29Z" fill="${amber}"/><path d="M37 34L40 24 49 32 53 21 60 32" fill="none" stroke="${accent}" stroke-width="2"/><path d="M48 33L52 28 56 33 52 37Z" fill="${paper}"/>`:`<path d="M36 35L31 20 42 26 49 14 56 26 67 19 63 35Z" fill="${amber}"/><path d="M36 33H63M41 29L49 19 57 29" fill="none" stroke="${accent}" stroke-width="2"/><path d="M49 23L52 27 49 31 46 27Z" fill="${paper}"/>`;
+   const bust=`<path d="M24 71V49L39 40 45 48 62 54 76 58V71Z" fill="${navy}"/><path d="M25 71V53L48 66 66 53 75 59V71Z" fill="${accent}"/><path d="M29 71V60L47 70 66 58 72 62V71" fill="none" stroke="${amber}" stroke-width="3"/><path d="M34 46Q27 29 47 26Q65 24 63 43L61 56 49 62 32 53Z" fill="${navy}"/><path d="M39 35Q43 32 59 34L60 40 65 45 60 46 59 51 53 53 54 58 44 61 45 49Q37 44 41 40Z" fill="${paper}"/><path d="M34 43Q47 39 47 32L36 32Z" fill="${navy}"/><path d="M51 38L57 39M53 41H55M55 48H59" fill="none" stroke="${navy}" stroke-width="1.55" stroke-linecap="round"/><path d="M35 51L43 54 49 61 62 54 65 56 49 66 37 59Z" fill="${amber}"/><path d="M31 57L34 60 31 63 28 60ZM69 60L72 63 69 66 66 63Z" fill="${paper}"/>${v===13?`<path d="M45 44Q52 52 61 50L60 55 55 60 46 55Z" fill="${navy}"/><path d="M53 47Q57 44 62 49L56 48Z" fill="${navy}"/>`:v===12?`<circle cx="42" cy="47" r="2.7" fill="${amber}"/><path d="M35 38Q28 46 36 52M38 38Q33 47 40 51" stroke="${amber}" fill="none"/>`:''}${head}${suitIcon(id,71,49,.51)}`;
+   const panel=`<path d="M26 10H72V44L83 48V67L72 70H24V36Z" stroke="${amber}" fill="#ffe7a0" stroke-width=".85"/>${idx(14,k=>`<path d="M27 ${12+3*k}L72 ${28+3*k}" stroke="${amber}" opacity=".58" stroke-width=".78"/>`)}<path d="M26 37V16H70V36" fill="none" stroke="${navy}" stroke-width=".8"/>${bust}<path d="M31 55L48 66L65 55M40 39L35 46 42 52M33 41L30 48 36 53M37 57L34 56M59 47H56" stroke="${amber}" fill="none" stroke-width=".95"/>${idx(6,k=>`<path d="M${28+k*3} 70l-3 -7M${53+k*3} 69l4 -9" stroke="${paper}" opacity=".77" stroke-width=".8"/>`)}`;
+   art=`${panel}<g transform="rotate(180 50 71)">${panel}</g><path d="M24 71H76" stroke="${amber}" stroke-width="1.3"/><path d="M44 71L50 66 56 71 50 76Z" fill="${paper}" stroke="${amber}" stroke-width="1.3"/>`;
+  }
+ }
+ return `<svg aria-hidden="true" viewBox="0 0 100 142" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><rect x="4" y="4" width="92" height="134" rx="4" fill="none" stroke="#95642d" opacity=".42" stroke-width=".83"/>${corner}<g transform="rotate(180 50 71)">${corner}</g>${art}${stamp?`<rect x="6" y="107" width="40" height="22" fill="#214641" rx="3"/><text x="25.5" y="122" text-anchor="middle" font-size="13" fill="#fff8e8" font-weight="bold">${P.marks[stamp][0]}</text>`:''}</svg>`;
+}
+function displayed(){return g.hand.slice().sort((i,j)=>sortMode?(P.suit(i)-P.suit(j)||P.rank(j)-P.rank(i)):(P.rank(j)-P.rank(i)||P.suit(i)-P.suit(j)))}
+function heading(){
+ return `<header class="top"><div class="brand">${emblem}<div><h1>黑潮印务</h1><div class="kicker">BLACKTIDE PRESS</div></div></div><div class="cash" aria-label="铜字 ${g.bank}" title="铜字 · 过关后在工坊使用"><span class="coin"></span><b>${g.bank}</b><span class="coinlabel">铜字</span></div>${btn('pause','菜单','menu')}</header>`
+}
+function subcontracted(round){return g.slips.find(x=>x.round===round)}
+function cleared(round){return round<g.round||round===g.round&&['shop','win'].includes(g.phase)}
+function side(z){
+ const {a,p,judge,rule,target}=P.info(g),boss=P.bossList[judge],active=rule!==-1,won=cleared(g.round),desk=g.phase==='desk',proof=!P.proof(g);
+ const stamp=a===0?active?(proof?`须打出两种牌型（${new Set(g.patterns).size}/2）`:'两种牌型已完成'):'须出两种牌型':'';
+ return `<aside class="side">${heading()}<div class="booklet">
+  ${btn('route',`<span class="issue">第 ${pad(a+1)} 期 <b>${P.issues[a]}</b></span><span>${g.hard?'严审 · ':''}${pad(g.round+1)} / 24 ›</span>`,'order')}
+  <div class="phase ${P.info(g,3*a+2).target>=10000?'long':''}">${P.phases.map((x,j)=>`<div class="stage ${j===p?'current':''} ${cleared(3*a+j)?'done':''}"><span>${subcontracted(3*a+j)?'代印':(cleared(3*a+j)?'✓ ':'')+x}</span><b>${cn(P.info(g,3*a+j).target)}</b></div>`).join('')}</div>
+  </div>
+  <div class="ledger-score ${target>=10000?'long':''}"><div class="tally"><span>${won?'已达标':'本轮得分'}</span><span><strong class="big" id="running">${cn(g.score)}</strong><b class="target"> / ${cn(target)}</b></span></div>
+  <div class="progress" role="progressbar" aria-label="过关进度" aria-valuemin="0" aria-valuemax="${target}" aria-valuenow="${Math.min(g.score,target)}"><i style="--p:${Math.min(100,100*g.score/target)}%"></i></div></div>
+  <div id="calc">${desk?formula(z.k,z.c||0,z.m||0,z.points||0):`<div class="stat"><span>本局最高单手</span><b>${cn(g.peak)}</b></div><div class="stat"><span>达标 / 代印</span><b>${g.completed} / ${g.slips.length}</b></div>`}</div>
+  <div class="resources"><div>剩余出牌 <b>${g.left}</b></div><div>剩余弃牌 <b>${g.disc}</b></div></div>
+  <div class="boss ${active?'':'future'}"><strong>${active?'本轮审印':'审印预告'} · ${boss[0]}</strong> <span>${boss[1]} ${stamp?`<b class="gold">${stamp}。</b>`:''}</span></div>
+  <nav class="nav" aria-label="牌局帮助">${btn('book','牌型表')}${btn('log','计分簿')}${btn('help','玩法') }${btn('pause','菜单','pauseMenu')}${!desk?btn('deck','牌库 · '+P.pool(g).length):''}</nav>
+  <div class="imprint"><span>${P.studio[g.studio][0]} · ${g.hard?'严审':'常规'}</span><small title="种子">${esc(g.seed)}</small></div>
+ </aside>`
+}
+function rack(){
+ let rev=P.info(g).rule===2&&g.phase==='desk',desk=g.phase==='desk';
+ return `<section class="rolls"><div class="tools"><div class="rolls-head"><span>印版 <b>${g.tools.length}/5</b> <span class="dir ${rev?'coral':''}">${rev?'右 → 左':'左 → 右'}</span></span><div class="bynd">${g.slips.length?btn('contracts','合约 '+g.slips.length+'/3','tickets'):''}${btn('tools','调序 / 图鉴','railbtn')}</div></div>
+ <div class="roller">${idx(5,ix=>{
+ let t=g.tools[ix],d=P.plates[t];
+ if(!d)return `<div class="empty" aria-label="空版位 ${ix+1}"><b>${roman[ix]}</b></div>`;
+ return btn('mod:'+ix,`${badge(t)}<strong>${d[0]}</strong><span class="tip">${d[1]}</span>`,'mod',false,`style="--color:${colors[d[3]]}" title="${d[1]}" aria-label="印版 ${ix+1} ${d[0]}，${d[1]}，点击调序"`)
+ })}</div></div>${desk?inkline():''}</section>`
+}
+function inkline(){
+ return `<div class="inkbar">
+ ${btn('inkhelp',`<span>双色墨 <small>?</small></span>${g.ink.map((n,i)=>`<span class="inkwell ${i?'mint':'coral'}" aria-label="${i?'玄墨':'朱墨'} ${n} 格">${i?'玄':'朱'} ${idx(3,x=>`<i class="${n>x?'full':''}"></i>`)}</span>`).join('')}`,'wells')}
+ <div class="inks">${P.inkSkills.map((sk,i)=>btn('skill:'+i,['留墨','朱 +8倍','玄 +72点','套 ×2.25'][i],'skill',!P.afford(g,i),`aria-pressed="${skill===i}" title="${sk[3]}"`)).join('')}</div></div>`
+}
+function formula(k,c,m,total,tag='本手预估',note=''){
+ return `<div class="forecast ${note?'counting':''}"><div class="formula-title"><b>${k==null?'待选牌':P.hands[k][0]+` <small>Lv.${g.level[k]}</small>`}</b><small>${note||('已选 '+choice.length+'/5')}</small></div><div class="formula"><span class="number blue" aria-label="牌点 ${c}"><small>牌点</small>${cn(c)}</span><span>×</span><span class="number red ${cn(m).length>=6?'long':''}" aria-label="倍率 ${m}"><small>倍率</small>${cn(m)}</span></div><div class="result"><small>${tag}</small><b>${cn(total)}</b></div></div>`
+}
+function hints(z){
+ const left=P.info(g).target-g.score;
+ if(choice.length&&z.error)return `<span class="coral">${z.error}</span>`;
+ if(choice.length){
+  let extra=!P.proof(g,z.k)?' · 还需另一种牌型':'',er=left-z.points;
+  return `<span><strong class="gold">${P.hands[z.k][0]} · ${cn(z.points)} 分</strong>　${er<=0?(extra?'分数已够':'<b class="mint">本手可达标</b>'):'还差 '+cn(er)+' 分'}${extra}</span>${btn('preview','明细 ›','railbtn')}`
+ }
+ if(!P.proof(g)&&g.patterns.length)return `<span>已印${P.hands[g.patterns[0]][0]}，<b class="gold">改出另一种牌型</b>${left<=0?'即可达标':'，还差 '+cn(left)+' 分'}。</span>${btn('book','牌型表','railbtn')}`;
+ if(guided&&g.round<3){
+  const defaultStart=g.seed==='FOUNDRY'&&g.studio===0&&g.disc===3&&!g.played;
+  let text=g.round===2?'审印要出两种牌型。先想好第二手。':g.round===1?'印版按顺序触发，先加倍率、后乘倍率。':defaultStart?'选 1–5 张。找五个连续点数，拼成顺子。':'选 1–5 张。对子、同花都能多得分。';
+  if(g.played&&g.round===0)text='得分会累加。弃牌可补满手牌，不消耗出牌次数。';
+  return `<span>${text}</span>${btn('coach','×','railbtn',false,'aria-label="收起引导"')}`
+ }
+ return `<span>${g.current?`上手 · ${P.hands[g.current.k][0]}　<b class="gold">+${cn(g.current.points)}</b>　`:''}本轮还差 ${cn(Math.max(0,left))} 分</span>${btn(g.current?'log':'book',g.current?'复盘 ›':'牌型表','railbtn')}`
+}
+function card(id,active,counts,index,count){
+ const a=(index-(count-1)/2)/(Math.max(1,count-1)/2);
+ const classes='card '+(P.red(id)?'red ':'')+(counts?'count':'')+(g.round!==dealtRound||!dealtHand.includes(id)?' arrive':liftId===id?' lifting':'');
+ return btn('card:'+id,cardArt(id)+`<i class="keycap" aria-hidden="true">${index+1}</i>`,classes,false,`style="--stagger:${index*35}ms;--angle:${a*8.5}deg;--arc:${a*a*12}%" aria-label="${index+1} · ${P.SUITNAME[P.suit(id)]}${P.RANK[id%13]}${g.marks[id]?' · '+P.marks[g.marks[id]][0]:''}" title="${P.label(id)} · ${P.pip(id)} 点${g.marks[id]?' · '+P.marks[g.marks[id]][2]:''}" aria-pressed="${active}"`)
+}
+function readout(){
+ const h=g.history[0];return h?`<div class="traceband"><span>${P.hands[h.k][0]}　<b class="gold">+${cn(h.points)} 分</b></span>${btn('log','逐项复盘 ›','railbtn')}</div>`:''
+}
+function table(z){
+ const cards=displayed(),n=cards.length;
+ return `<section class="mat">
+ <div class="breath" aria-hidden="true" id="proofs"></div>
+ <div class="hintbar" id="hint" aria-live="polite">${hints(z)}</div>
+ <div class="shelf"><div class="hand" style="--n:${n}" role="group" aria-label="手牌">${cards.map((id,i)=>card(id,choice.includes(id),z.ids?.includes(id),i,n)).join('')}</div>
+ ${btn('deck',`<span class="backs">${back()}</span><b>余牌 ${g.pile.length}</b>`,'deck',false,'aria-label="查看牌库，余牌 '+g.pile.length+' 张"')}</div>
+ <div class="buttons">${btn('discard',P.recycle(g,choice)?'弃牌 +墨':'弃牌'+(choice.length?' · '+choice.length:''),'discard',!choice.length||!g.disc||!g.pile.length)}${btn('clear','清选','clean',!choice.length)}${btn('sort',sortMode?'按点数':'按花色','clean')}${btn('play','出牌'+(choice.length?' · '+choice.length:''),'solid',!!z.error)}</div>
+ </section>`
+}
+
+
+function market(){
+ let pay=g.pay,s=g.shop,next=P.info(g,g.round+1),price=P.lessonPrice(g,lesson);
+ return `<section class="market plate"><div class="row split"><div><div class="kicker">TYPE FOUNDRY · ${pad(g.round+1)}</div><h2>换版工坊</h2></div><div class="row nextline">${P.tender(g).length?btn('tender','代印'+P.phases[next.p]+' · 换合约','slip-link'):''}${btn('next','进入'+P.phases[next.p]+' · '+cn(next.target)+' 分','solid')}</div></div>
+ <div class="receipt"><span><b class="mint">本轮达标</b>　报酬 ${pay.fee} · 余手 ${pay.speed} · 库存 ${pay.interest}${pay.ledger?' · 账房 '+pay.ledger:''}</span><strong class="gold">+${pay.total} 铜字</strong></div>
+ ${next.p===2?`<div class="brief"><b>下轮审印 · ${P.bossList[next.judge][0]}</b>　${P.bossList[next.judge][1]} ${g.round===1?'<strong>须打出两种牌型，单手超分也要再出一种。</strong>':''}</div>`:''}
+ <div class="row split"><h3>印版供应 <small>${g.tools.length>=5?'已满，点击已装印版出售':'入手后自动置于右端'}</small></h3>${btn('roll','换货 · '+P.rerollCost(g)+' 铜字'+(P.signed(g,3)?'（联采）':''),'small',g.bank<P.rerollCost(g))}</div><div class="shop-grid">${s.items.map((id,i)=>{
+ if(id==null)return '<div class="stock bought muted">已售出</div>';let d=P.plates[id];
+ return `<div class="stock" style="--color:${colors[d[3]]}"><div class="row">${badge(id)}<div><h3>${d[0]}</h3><small>${typeNames[d[3]]}印版</small></div></div><p>${d[1]}</p>${btn('buy:'+i,'购入 '+d[2]+' 铜字','',g.tools.length>=5||g.bank<d[2],`aria-label="购入${d[0]} · ${d[2]} 铜字"`)}</div>`
+ }).join('')}</div>
+ <div class="shopsplit"><section class="service"><h3>牌型进修</h3>${s.lesson?'<p class="mint">已进修，下次达标后可再升级。</p>':`<select id="lesson" aria-label="选择升级牌型">${P.hands.map((h,k)=>`<option value="${k}" ${lesson===k?'selected':''}>${h[0]} · Lv.${g.level[k]}　+${h[3]} 点 / +${h[4]} 倍</option>`).join('')}</select>${btn('teach','升一级 · '+price+' 铜字','',g.bank<price)}`}</section><section class="service"><h3>单牌改印</h3>${s.edit?'<p class="mint">本次已改印，后续每关生效。</p>':`<p>为任意一张扑克牌加印记，或精简牌库。每次到店限一张。</p>${btn('edit','选牌改印 · 4 铜字起','',g.bank<4)}`}</section></div>
+ ${next.p===2?'':`<p class="muted secondary">下一关：${P.issues[next.a]} · ${P.phases[next.p]}。${g.round===0?'先加倍率再乘倍率。点上方印版即可调序。':'每存 5 铜字，结算多领 1 枚，最多 4 枚。'}</p>`}</section>${readout()}`
+}
+function end(){
+ let passed=g.phase==='win',most=g.uses.indexOf(Math.max(...g.uses)),short=P.info(g).target-g.score;
+ return `<section class="ending plate"><div class="kicker">${passed?'FINAL EDITION':'PRESS STOPPED'} / ${esc(g.seed)}</div><h2>${passed?'八期付梓，终版封存':short<=0&&!P.proof(g)?'停印 · 未打出两种牌型':'停印 · 差 '+cn(short)+' 分'}</h2><p>${passed?(g.slips.length?'亲自达标 '+g.completed+' 轮，分社代印 '+g.slips.length+' 轮，八次审印全部通过。':'二十四轮委托全部达标。可用原种子尝试更少的出牌次数。'):'本局在第 '+(P.info(g).a+1)+' 期'+P.phases[P.info(g).p]+'止步。印版、进修和铜字随本局结束，复盘记录可保留。'}</p><div class="report">${[['最高单手',cn(g.peak)],['累计分数',cn(g.total)],['达标 / 代印',g.completed+' / '+g.slips.length],['主力牌型',P.hands[most][0]],['出牌次数',g.printed],['弃牌次数',g.waste]].map(([k,v])=>`<div class="income"><small>${k}</small><h3 class="gold">${v}</h3></div>`).join('')}</div><div class="row">${btn('again','同种子重开','solid')}${btn('new','另开新局')}${btn('log','复盘得分')}</div></section>${readout()}`
+}
+function paint(){
+ if(scenery){scenery.dataset.issue=String(P.info(g).a);scenery.dataset.phase=String(P.info(g).a===0?P.info(g).p:0)}
+ const z=g.phase==='desk'?P.score(g,choice,skill):null;
+ const cls=g.phase+(previousScene!==g.phase?' change':'');
+ root.innerHTML=`<main class="workspace ${cls}">${side(z)}<div class="main">${rack()}${z?table(z):g.phase==='shop'?market():end()}<footer class="foot" data-storage="${storage}"><span class="pc">1–9 选牌　Enter 出牌　Backspace 弃牌　Esc 菜单</span><span>${storage?'本机自动保存':'本机无法保存，请勿刷新'}</span>${location.pathname.includes('/games/')?'<a href="../index.html">返回大厅</a>':''}</footer></div></main>`;
+ previousScene=g.phase;dealtRound=g.round;dealtHand=g.hand.slice();liftId=-1
+}
+
+function modal(title,html){
+ win.innerHTML=`<div class="window"><div class="row split heading"><h2>${title}</h2>${btn('close','关闭','ghost small')}</div>${html}</div>`;
+ if(!win.open)win.showModal();win.scrollTop=0;
+}
+function dismiss(){if(win.open)win.close()}
+function modalBook(){
+ modal('牌型表',`<p>使用 1–5 张手牌；只按最高成立的牌型计分。只给<strong class="gold">参与牌型的牌</strong>加点，A 算 11，J、Q、K 算 10，其余按面值。顺子里的 A 可居首或居尾。</p><div class="handbook">${P.hands.map((h,k)=>{let [c,m]=P.stats(g,k);return `<div class="trow"><b>${h[0]} <small>${g.level[k]} 级</small></b><span>${P.hints[k]}</span><span class="mono mint">${c} × ${m}</span></div>`}).reverse().join('')}</div><p class="secondary">没有成立的组合时，以最高点数的单张为高牌。夹带的非计分牌会一起移出手牌。牌点 × 倍率后向下取整。</p>${btn('help','查看整局规则')}`);
+}
+function showDeck(edit=false){
+ if(edit&&(!g.shop||g.shop.edit))return;
+ let isGame=g.phase==='desk',n=P.pool(g).length,held=g.hand,draw=g.pile;
+ let cells=Array.from({length:52},(_,j)=>{let i=13*Math.floor(j/13)+(12-j%13),mk=g.marks[i],name=P.label(i),inHand=held.includes(i),left=draw.includes(i);let cls='unit '+(P.red(i)?'red ':'')+(mk===4?'cut ':isGame?inHand?'held ':!left?'gone ':'':'')+(cardTarget===i&&edit?'picked':'');let body=`${name}${mk>0&&mk<4?'<span>'+P.marks[mk][0]+'</span>':''}`;
+ return edit?btn('pick:'+i,body,cls,mk===4,`aria-label="选择${P.SUITNAME[P.suit(i)]}${P.RANK[i%13]}"`):`<div class="${cls}">${body}</div>`}).join('');
+ let controls='';
+ if(edit&&cardTarget>=0){let id=cardTarget;controls=`<h3>${P.label(id)} · ${P.marks[g.marks[id]][0]}</h3>${P.marks.slice(1).map(([name,price,desc],j)=>`<div class="row split"><span class="secondary">${desc}</span>${btn('stamp:'+(j+1),name+' · '+price+' 铜字','small',g.bank<price||g.marks[id]===j+1||(j===3&&n<=32))}</div>`).join('')}<p class="secondary">本次购买会替换该牌现有印记；切除无法撤销。每次到店仅可改一张。</p>`}
+ modal(edit?'选牌改印':'牌库 · '+n+' 张',`<p>${edit?'选择要加工的牌，再选择印记。本局后续所有轮次生效。':isGame?'金框为手牌，浅色为待抽，变暗表示本轮已用。下一轮重洗。':'展示本局所有可用的牌。带删除线的牌已被切除。'}</p><div class="deckgrid">${cells}</div>${controls}${!edit?`<p class="secondary">${P.SUIT.map((s,i)=>s+' '+(isGame?draw:P.pool(g)).filter(x=>P.suit(x)===i).length).join('　')}　·　${isGame?'待抽 '+draw.length+' 张':'未切除 '+n+' 张'}</p><div class="secondary muted">银箔 +28 点 / 朱砂 +5 倍率 / 重刻再加一次原始牌点和 2 倍率。</div>`:''}`)
+}
+function showTools(ix=-1){
+ let mode=g.phase==='shop',d=P.plates[g.tools[ix]];
+ let owned=`<div class="stack">${g.tools.map((t,i)=>`<div class="sale-row" style="--color:${colors[P.plates[t][3]]}">${badge(t)}<div><strong class="gold">${i+1}. ${P.plates[t][0]}</strong><p class="secondary">${P.plates[t][1]}</p></div><span class="row">${btn('move:'+i+':-1','左移','small',i===0,`aria-label="${P.plates[t][0]}左移"`)}${btn('move:'+i+':1','右移','small',i===g.tools.length-1,`aria-label="${P.plates[t][0]}右移"`)}${mode?btn('sell:'+i,'售 '+Math.floor(P.plates[t][2]/2),'small danger'):''}</span></div>`).join('')||'<p>尚未装配印版。</p>'}</div>`;
+ if(g.phase!=='desk'&&!mode)owned='';
+ let catalogue=`<details><summary>全部 ${P.plates.length} 块印版 · 点击展开</summary><div class="modlist" style="margin-top:12px">${P.plates.map((v,i)=>`<div style="--color:${colors[v[3]]}">${badge(i)}<div><strong>${v[0]} · ${v[2]} 铜字</strong><p>${v[1]}</p></div></div>`).join('')}</div></details>`;
+ modal(d?'调序 · '+d[0]:'印版调序',`<p>${P.info(g).rule===2&&g.phase==='desk'?'本关退片，从右向左结算。':'印版依次从左向右结算。'}先把加法凑到触发条件，再放乘算印版。改变顺序不消耗出牌机会。${mode?'出售立刻生效。':''}</p>${owned}${catalogue}${btn('doneMod','完成调序','solid')}`)
+}
+function detail(z){
+ return `<ol class="ledger">${z.steps.map(x=>`<li><span>${esc(x.name)} <small>${esc(x.what)}</small></span><b class="mono">${cn(x.c)} × ${cn(x.m)}</b></li>`).join('')}</ol><div class="row split"><span>${z.chosen.map(P.label).join('　')}</span><b class="gold">${cn(z.points)} 分</b></div>`;
+}
+function showLog(){modal('计分簿 · 最近十二手',g.history.length?g.history.map((z,i)=>`<details class="hist" ${i===0?'open':''}><summary>${pad(z.round+1)} / 24　${P.hands[z.k][0]}　<b class="gold">${cn(z.points)} 分</b></summary>${detail(z)}</details>`).join(''):'<p>出牌后可在这里复盘每次触发。</p>')}
+function showHelp(){
+ modal('玩法 · 从试印到终版',`<div class="stack"><h3>一　选牌</h3><p>从 52 张标准牌开始，常规手牌上限为 8 张。点选 1–5 张，先看预估分。顺子、同花等强组合需要五张；对子只计两张，夹带其他牌可顺便换牌。试印、正刊和审印各算一轮，八期共 24 轮。</p><h3>二　打分</h3><p>常规每轮 4 手、3 次弃牌。打出和弃掉的牌都留在本轮废版堆，直至下轮重洗。轮内累积分数达标即过关。印刷流程为：牌型基础 → 单牌与印记 → 加法合约 → 单色加成 → 印版按序触发 → 乘法合约 → 双色套印 → 审印终裁。各次乘算保留两位小数，末尾总分向下取整。</p><h3>三　构筑</h3><p>试印、正刊、审印达标分别发 4 / 5 / 7 枚铜字，另算剩余出牌次数和库存利息。每存 5 枚领 1，最多 4 枚。工坊中可购入、出售、调序印版，换掉备货，升级一个牌型或加工一张牌。商店换货本轮从 3 枚起，每换一次加 1。</p><h3>四　委托代印</h3><p>在工坊，可将下一轮试印或正刊交给分社，从两份合约中签一份，直接进入再下一轮。放弃代印轮的全部报酬、积墨和逛店机会，换取本局长期效果。合约不占印版位，不能撤销，每期至多签一份、整局三份。换货不会改变邀约，审印必须亲自过关。</p><h3>五　审印</h3><p>第一期审印还需打出两种牌型，分数够了也不能只出一种。每期最后一轮另有审印条件，整期都能预见。高牌、同花都能构筑，别让一次“重影”锁住你最强的牌型。油墨可留到下轮，必要时再用。</p><p class="secondary">数字 1–9 选牌，Enter 出牌，Backspace 弃牌，Esc 菜单 / 关窗。没有倒计时；整理牌序、查看余牌或换印版顺序均不消耗机会。</p></div><div class="row">${btn('book','查看牌型表')}${btn('inkhelp','用墨规则')}${btn('close','回到桌面','solid')}</div>`)
+}
+function showInk(){
+ modal('双色套印',`<p>按照<b class="gold">计分牌</b>的颜色积墨：红牌多得 1 朱墨，黑牌多得 1 玄墨。相同时补库存较少的一色，同量先朱。每色最多 3 格，跨轮保留。先扣后补；弃牌不积墨。</p>${P.inkSkills.map((s,i)=>`<div class="row"><b class="${i===1?'coral':i===2?'mint':'gold'}">${s[0]}</b><span>${s[3]}</span></div>`).join('')}<p class="secondary">单色可提前触发“压辊”或“折光”，双色适合压在最后放大整套效果。</p>${btn('close','回到桌面','solid')}`)
+}
+function showContracts(){
+ modal('分社合约 · '+g.slips.length+' / 3',`<p>本局始终有效，独立于五个印版位。加法合约先于印版结算，乘法合约在印版后、双色套印前结算。</p>`+g.slips.map(s=>`<section class="slip"><small>第 ${Math.floor(s.round/3)+1} 期 · 代印${P.phases[s.round%3]}</small><h3>${P.contracts[s.kind][0]}</h3><p>${P.contracts[s.kind][1]}</p></section>`).join('')+btn('route','查看全部委托'));
+}
+function showTender(kind=-1){
+ let options=P.tender(g);
+ if(!options.length)return;
+ const skipped=P.info(g,g.round+1),dest=P.info(g,g.round+2);
+ const header=`<p>交给分社：<b class="gold">${P.issues[skipped.a]} · ${P.phases[skipped.p]}（${cn(skipped.target)} 分）</b>。你会放弃该轮报酬、积墨和工坊机会，换取一份本局长期合约。</p>`;
+ const next=`<section class="boss ${dest.p===2?'':'future'}"><strong>签约后直接进入 ${P.issues[dest.a]} · ${P.phases[dest.p]}，目标 ${cn(dest.target)} 分</strong><span>${dest.p===2?'审印条件':'本期预告'} · ${P.bossList[dest.judge].join('：')+(g.round===0?' 首期审印还须打出两种牌型。':'')}</span></section>`;
+ if(!options.includes(kind)){
+  modal('分社代印 · 二选一',header+`<div class="slip-pair">${options.map(i=>btn('viewSlip:'+i,'<strong>'+P.contracts[i][0]+'</strong><span>'+P.contracts[i][1]+'</span><b>查看签约详情</b>','slip')).join('')}</div>`+next+`<small>已签 ${g.slips.length}/3。每期至多一次；不占印版位，换货不更换合约。</small>${btn('close','暂不代印，返回工坊')}`);
+  return;
+ }
+ modal('签约确认',`<section class="slip"><h3>${P.contracts[kind][0]}</h3><p>${P.contracts[kind][1]}</p></section>`+header+next+`<p class="secondary">签约后立即离店，无法撤回。代印不计作亲自过关。</p><div class="row">${btn('sign:'+kind,'签约并进入'+P.phases[dest.p],'solid')}${btn('tender','重新选择')}${btn('close','留在工坊','ghost')}</div>`);
+}
+function route(){
+ modal('八期委托',`<p>试印、正刊和审印逐轮递进。每轮刷新出牌、弃牌和抽牌堆；同局的牌型升级、印记和印版会保留。已达标 ${g.completed} 轮，代印 ${g.slips.length} 轮。</p><div class="issue-grid">${P.issues.map((nm,i)=>`<div class="${i===P.info(g).a?'here':''}"><strong>${pad(i+1)} · ${nm}</strong>${[0,1,2].map(j=>`<span>${P.phases[j]}　${cn(P.info(g,3*i+j).target)}${subcontracted(3*i+j)?' · 代印':cleared(3*i+j)?' ✓':''}</span>`).join('')}<b class="gold">${P.bossList[P.info(g,3*i+2).judge][0]}${!i?' · 两种牌型':''}</b></div>`).join('')}</div>${btn('close','关闭委托表','solid')}`)
+}
+function pause(){
+ modal('菜单 · 已暂停',`<p>第 ${P.info(g).a+1} 期 · ${P.phases[P.info(g).p]}，种子 <b class="gold">${esc(g.seed)}</b>，${P.studio[g.studio][0]}。${storage?'进度已自动保存在当前浏览器。':'当前设备禁用存档，关闭页面会丢失进度。'}</p><div class="row">${btn('sound',sound?'音效开':'音效关',sound?'on':'')}${btn('fast',fast?'快速结算':'逐步结算',fast?'on':'')}${btn('help','玩法说明')}${btn('route','查看八期')}</div><div class="row">${btn('close','继续本局','solid')}${btn('new','新开一局')}${btn('records','结局记录')}</div>`)
+}
+function fresh(){
+ formType=g.studio;
+ modal('新开印单',`<div class="newrun"><label for="seedIn">种子 · 相同种子与起始配置可重现发牌</label><input id="seedIn" aria-label="种子" value="${esc(g.seed)}" maxlength="20" autocapitalize="characters" spellcheck="false"><div class="row split">${btn('random','随机种子','small ghost')}<small>字母、数字、短横与下划线</small></div>${P.studio.map(([name,body],i)=>btn('studio:'+i,`<strong>${name}</strong><p>${body}</p>`,'choice',false,`aria-pressed="${formType===i}"`)).join('')}<label class="row"><input style="width:auto;min-height:0;accent-color:var(--gold)" id="hard" type="checkbox" ${g.hard?'checked':''}>严审模式 · 目标分提高 50%</label><p class="coral secondary">开始后会替换当前进度，已完成的结局记录保留。</p>${btn('start','确认开始新局','solid')}</div>`)
+}
+function finalRecord(){
+ if(!['win','loss'].includes(g.phase))return;
+ records.unshift({seed:g.seed,mode:g.studio,hard:g.hard,ok:g.phase==='win',done:g.completed,outsourced:g.slips.length,peak:g.peak,hands:g.printed});records=records.slice(0,15);save(historyKey,records)
+}
+function menuRecords(){modal('结局记录',records.length?records.filter(x=>x&&typeof x.seed==='string').map(r=>`<div class="hist"><strong class="gold">${r.ok?'终版':'停印'} · ${esc(r.seed)}</strong><p class="secondary">${r.hard?'严审':'常规'} · 达标 ${cn(r.done)} 轮${r.outsourced?'　代印 '+cn(r.outsourced)+' 轮':''}　${cn(r.hands)} 手　最高 ${cn(r.peak)}</p></div>`).join(''):'<p>本机暂时没有已结束的印单。</p>')}
+function reset(seed,st,hard){dismiss();dealtRound=-1;choice=[];skill=0;lesson=1;g=P.create(seed,st,hard);save(key,g);paint();beep(391);window.scrollTo(0,0)}
+function commit(){save(key,g);paint()}
+function stop(){
+ clearTimeout(timer);ani=null;phaseTick=0;paint();
+ if(g.phase!=='desk')window.scrollTo(0,0)
+}
+function stage(){
+ if(!ani)return;
+ if(phaseTick>=ani.steps.length){stop();return}
+ const t=ani.steps[phaseTick],final=phaseTick===ani.steps.length-1;
+ const calc=$('calc'),hint=$('hint');if(!calc||!hint){stop();return}
+ if(phaseTick===0){
+  const proof=$('proofs');
+  if(proof)proof.innerHTML=`<div class="sample">${ani.chosen.map((id,i)=>`<div class="mini ${P.red(id)?'red':''} ${ani.ids.includes(id)?'':'faint'}" data-i="${id}" style="--k:${i}">${cardArt(id)}</div>`).join('')}</div>`;
+ }
+ calc.innerHTML=formula(ani.k,t.c,t.m,Math.floor(t.c*t.m+1e-7),final?'本手得分':'结算中',pad(phaseTick+1)+' / '+pad(ani.steps.length));
+ hint.innerHTML=`<span class="float"><b class="gold">${esc(t.name)}</b> · ${esc(t.what)}${final?'　+'+cn(ani.points)+' 分':''}</span>${btn('skip','跳过','railbtn')}`;
+ root.querySelectorAll('.roller .mod').forEach((el,i)=>el.classList.toggle('live',t.ix===i));
+ root.querySelectorAll('.sample .mini').forEach(el=>{
+   const active=Number(el.dataset.i)===t.id;el.classList.toggle('scoring',active);
+   if(active)el.dataset.t=t.what
+ });
+ root.querySelectorAll('.hand .card').forEach(el=>el.classList.toggle('spent',ani.chosen.some(i=>el.dataset.a==='card:'+i)));
+ if(final&&$('running'))$('running').textContent=cn(g.score);
+ beep(290+phaseTick*52,final?.15:.06);
+ phaseTick++;timer=setTimeout(stage,final?440:205);
+}
+function submit(){
+ const z=P.play(g,choice,skill);if(z.error){callout(z.error);return}
+ if(g.phase==='shop')lesson=z.k;
+ save(key,g);finalRecord();choice=[];skill=0;
+ if(fast||reduced){beep(650);stop();return}
+ ani=z;phaseTick=0;stage();
+}
+
+function dispatch(action){
+ let [a,b,c]=action.split(':'),i=Number(b),j=Number(c);
+ if(ani){if(a==='skip')stop();return}
+ clearTimeout(toastTimer);$('toast').textContent='';
+ switch(a){
+  case 'coach':guided=false;paint();return;
+  case 'close':dismiss();return;
+  case 'pause':pause();return;
+  case 'help':showHelp();return;
+  case 'route':route();return;
+  case 'contracts':showContracts();return;
+  case 'tender':showTender();return;
+  case 'viewSlip':showTender(i);return;
+  case 'sign':if(P.sign(g,i)){dismiss();choice=[];skill=0;commit();beep(521);window.scrollTo(0,0);callout('合约生效 · '+P.contracts[i][0])}return;
+  case 'book':modalBook();return;
+  case 'inkhelp':showInk();return;
+  case 'deck':showDeck(false);return;
+  case 'log':showLog();return;
+  case 'tools':showTools();return;
+  case 'mod':showTools(i);return;
+  case 'doneMod':dismiss();paint();return;
+  case 'move':if(P.swap(g,i,j)){save(key,g);paint();showTools(i+j);beep(344)}return;
+  case 'sell':if(P.sell(g,i)){save(key,g);paint();showTools();beep(296)}return;
+  case 'records':menuRecords();return;
+  case 'sound':sound=!sound;prefsSave();pause();beep(465);return;
+  case 'fast':fast=!fast;prefsSave();pause();return;
+  case 'again':if(g.phase==='loss'||g.phase==='win')reset(g.seed,g.studio,g.hard);return;
+  case 'new':fresh();return;
+  case 'random':$('seedIn').value=Math.random().toString(36).slice(2,10).toUpperCase();return;
+  case 'studio':formType=i;win.querySelectorAll('.choice').forEach((el,x)=>el.setAttribute('aria-pressed',String(i===x)));return;
+  case 'start':reset($('seedIn').value,formType,$('hard').checked);return;
+  case 'preview':{const z=P.score(g,choice,skill);if(!z.error)modal('本手试算 · '+P.hands[z.k][0],detail(z)+btn('close','继续选牌','solid'));return}
+  case 'edit':cardTarget=-1;showDeck(true);return;
+  case 'pick':cardTarget=i;showDeck(true);return;
+  case 'stamp':if(P.edit(g,cardTarget,i)){dismiss();beep(462);commit();callout(P.label(cardTarget)+' 已'+P.marks[i][0])}return;
+  case 'buy':if(P.buy(g,i)){beep(590);commit();callout('印版已装入，可在上方调整顺序')}return;
+  case 'roll':if(P.reroll(g)){beep(310);commit()}return;
+  case 'teach':if(P.teach(g,lesson)){beep(532);commit();callout(P.hands[lesson][0]+' 升至 '+g.level[lesson]+' 级')}return;
+  case 'next':if(P.next(g)){choice=[];skill=0;commit();beep(440);window.scrollTo(0,0)}return;
+ }
+ if(g.phase!=='desk')return;
+ if(a==='card'&&g.hand.includes(i)){
+  if(choice.includes(i))choice=choice.filter(v=>v!==i);
+  else if(choice.length<5){choice.push(i);liftId=i}else {callout('每次最多选择五张牌');return}
+  beep(302+choice.length*38,.045,'triangle');paint();return
+ }
+ if(a==='play'&&choice.length){submit();return}
+ if(a==='clear'){choice=[];skill=0;paint();return}
+ if(a==='discard'){let recycled=P.recycle(g,choice);if(P.discard(g,choice)){choice=[];skill=0;beep(228,.08,'triangle');commit();finalRecord();if(recycled)callout('回墨槽 · 已回收双色墨')}return}
+ if(a==='sort'){sortMode=1-sortMode;prefsSave();paint();return}
+ if(a==='skill'&&P.afford(g,i)){skill=i;paint();return}
+}
+function handle(e){let hit=e.target.closest('button[data-a]');if(!hit||hit.disabled)return;dispatch(hit.dataset.a)}
+root.addEventListener('click',handle);win.addEventListener('click',handle);
+root.addEventListener('change',e=>{if(e.target.id==='lesson'){lesson=Number(e.target.value);paint()}});
+document.addEventListener('keydown',e=>{
+ if(e.ctrlKey||e.altKey||e.metaKey||e.repeat||e.isComposing)return;
+ if(win.open)return;
+ if(ani){if(['Enter','Escape',' '].includes(e.key)){e.preventDefault();stop()}return}
+ if(e.key==='Escape'){e.preventDefault();pause();return}
+ if(g.phase!=='desk'||['INPUT','SELECT','TEXTAREA'].includes(e.target.tagName))return;
+ if(e.key==='Enter'&&e.target.tagName==='BUTTON')return;
+ if(/^[1-9]$/.test(e.key)){let id=displayed()[Number(e.key)-1];if(id!==undefined){e.preventDefault();dispatch('card:'+id)}}
+ else if(e.key==='Enter'&&choice.length){e.preventDefault();dispatch('play')}
+ else if(e.key==='Backspace'){e.preventDefault();if(choice.length)dispatch('discard')}
+});
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&ani)stop()});
+paint();save(key,g);if(raw&&!res)callout(backup?'存档异常，已恢复至上个有效操作。':'存档无法读取，已从初始种子恢复。');
+})();
+</script>
+</body></html>

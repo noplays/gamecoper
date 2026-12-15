@@ -1,0 +1,151 @@
+{
+  "version": "1.0.0",
+  "games": [
+    {
+      "id": "press",
+      "title": "黑潮印务",
+      "genre": "卡牌构筑",
+      "scope": "8 期 · 24 轮",
+      "description": "排好印版顺序，让一手普通的牌翻出几倍印分。",
+      "controls": "数字选牌，Enter 出牌",
+      "launch": "web/games/press.html",
+      "cover": "web/covers/press.svg",
+      "tests": [
+        "tests/press.cjs"
+      ],
+      "sha256": "cfe87d5ba99dfd0df9467de3b9625fba83ff4d84474d8fe42111e4f65d2c5118",
+      "coverSha256": "41f8303835821daf3fbb67258dff3c65153888ebf325e08709b45cf376d831b4"
+    },
+    {
+      "id": "tidal",
+      "title": "潮闸守夜",
+      "genre": "布阵解谜",
+      "scope": "5 港 · 15 关",
+      "description": "把灯火分给最吃紧的水道，在潮头抵达前合闸。",
+      "controls": "选机关后点水道，空格收灯",
+      "launch": "web/games/tidal.html",
+      "cover": "web/covers/tidal.svg",
+      "tests": [
+        "tests/tidal.cjs"
+      ],
+      "sha256": "3d3e5efd7f0ac83bc737cdd1136b2038234e323a71f4ab28e9858e88ef45b927",
+      "coverSha256": "f016cdda446a726ca6b8f4015945fc080324915d6059afdc094afd6fdedeebd0"
+    },
+    {
+      "id": "arena",
+      "title": "赤砂熔舱",
+      "genre": "机甲生存",
+      "scope": "3 机体 · 12 波",
+      "description": "冲出红圈，收集金晶，再用六个机位拼出自己的战法。",
+      "controls": "WASD 移动，空格冲刺",
+      "launch": "web/games/arena.html",
+      "cover": "web/covers/arena.svg",
+      "tests": [
+        "tests/arena.cjs"
+      ],
+      "sha256": "5f76edfc9947950cbe1203595819f3621108f836f102cebb4768eca61d0eae48",
+      "coverSha256": "9f4bb36d1a8ceefafbe40a61e0337419efc923dc97bd4c2ab8e435bc795bf4e9"
+    },
+    {
+      "id": "rain",
+      "title": "雨核遗城",
+      "genre": "动作探索",
+      "scope": "12 街区 · 双结局",
+      "description": "点亮旧城的灯，找到一条能从高处折返的近路。",
+      "controls": "空格跳，J 连击，L 疾避",
+      "launch": "web/games/rain.html",
+      "cover": "web/covers/rain.svg",
+      "tests": [
+        "tests/rain.cjs"
+      ],
+      "sha256": "950856850847069dcc21b6cb7f7f34cbb17a06680b2436713b65d46f1713b0be",
+      "coverSha256": "55ec8cee3b779e13b0333d71febdc0bcd80222a5c12fd8c0096700698864c46d"
+    },
+    {
+      "id": "sling",
+      "title": "悬风货港",
+      "genre": "物理解谜",
+      "scope": "12 关 · 34 锁",
+      "description": "读风向，松开铜轮。落下的栈架也能撞开货锁。",
+      "controls": "向左下拖动，松手发运",
+      "launch": "web/games/sling.html",
+      "cover": "web/covers/sling.webp",
+      "tests": [
+        "tests/sling.cjs"
+      ],
+      "sha256": "b54616896bfb05b547f0d0add0f2c097eda10246bb7f12a83f918415d7857178",
+      "coverSha256": "89e754e46d630b6fcf3ee4f31e20bd8c8deff3b2198a3d17d211533c67919868",
+      "artwork": "artwork/sling.svg",
+      "artworkSha256": "a38697a9bc9b978889aa478dbc4551896cfcb1fb92f41fb41fad5e39b202f9b7"
+    },
+    {
+      "id": "voxel",
+      "title": "浮石灯塔",
+      "genre": "立体建造",
+      "scope": "3 座浮岛",
+      "description": "拆去挡路的浮石，铺桥跨过云海，把光带回灯塔。",
+      "controls": "WASD 走，X 拆，C 搭",
+      "launch": "web/games/voxel.html",
+      "cover": "web/covers/voxel.webp",
+      "tests": [
+        "tests/voxel.cjs"
+      ],
+      "sha256": "f005f8788df91c14598f7e4d324f6a5990ab6b17e60134d235e3ecf5433b7647",
+      "coverSha256": "3b653b418313a0000146b409134a423e75e497498d49c0e77661f0025bf6f48b",
+      "artwork": "artwork/voxel.svg",
+      "artworkSha256": "99a40d1912fc624d4aabce535f48be8c6858ba1ad862338d2146530a0c6c086a"
+    },
+    {
+      "id": "platform",
+      "title": "逆潮邮差",
+      "genre": "精密跳跃",
+      "scope": "9 站 · 隐藏夜航",
+      "description": "从黄铜边沿起跳，借风环再冲一次，赶上最后一班船。",
+      "controls": "空格跳，X 冲刺，C 抓墙",
+      "launch": "web/games/platform.html",
+      "cover": "web/covers/platform.webp",
+      "tests": [
+        "tests/platform.cjs",
+        "tests/platform-journeys.cjs"
+      ],
+      "sha256": "7c2feebba0d33542932a94077db9a2dee10eff6d67e8f22b3e58fd34371332dd",
+      "coverSha256": "53c90f26f9341cbb96c37b952184257caa5f810200d0dc95542e60020811ed80",
+      "artwork": "artwork/platform.svg",
+      "artworkSha256": "82706143f4b7fbf8b37269059001b06451b03ab48b03b875d187cec53b385a7e"
+    },
+    {
+      "id": "rail",
+      "title": "溯光特快",
+      "genre": "三轨跑酷",
+      "scope": "3 线 · 双速 · 无尽",
+      "description": "提前看清下一处道岔，把唯一的滑翼留给险段。",
+      "controls": "方向键换轨、跳跃和下滑",
+      "launch": "web/games/rail.html",
+      "cover": "web/covers/rail.webp",
+      "tests": [
+        "tests/rail.cjs"
+      ],
+      "sha256": "a3d2d7a770b998474e2546fab3a74a0f84cd3c529c2b714492711beaf1b5cde8",
+      "coverSha256": "eb33b4fc34b5f002909f6d2bbcf93a77d8194c6ddd9a3d7ef917d75314a47496",
+      "artwork": "artwork/rail.svg",
+      "artworkSha256": "2db113636d8594982d9c93d5b1de7ed2d6332179c3ff26bf60523b886dc8d030"
+    },
+    {
+      "id": "slice",
+      "title": "千折夜渡",
+      "genre": "划线节奏",
+      "scope": "6 章 · 101 波",
+      "description": "一笔划开成串折纸，在红叉墨印前及时收手。",
+      "controls": "按住划过，空格暂停",
+      "launch": "web/games/slice.html",
+      "cover": "web/covers/slice.webp",
+      "tests": [
+        "tests/slice.cjs"
+      ],
+      "sha256": "5d1358a406c90d840b0bdcdf06e901ea959270a25170db7df1e5888679a52042",
+      "coverSha256": "04e95ada7b0e87f495d51c840ddc9fed4a3b4d3c1bdc0a5c7c9ce66833a7a4e3",
+      "artwork": "artwork/slice.svg",
+      "artworkSha256": "3f4d3b48222c72154e4726027ed689833f3145eca2f59644579f13a51ea72c6c"
+    }
+  ]
+}
